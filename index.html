@@ -1,0 +1,511 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>بوصلة للتعلم الرقمي للمدرسين</title>
+<meta name="claude:search" content="منصة تدريبية لمعلمي العلوم المتكاملة: اختبار قبلي، خمسة مستويات للكفايات تُفتح بالتتابع، واختبار بعدي وشارات. واجهة عربية.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f8;--card:#fff;--ink:#10263a;--mut:#546a7b;--line:#d5e1e6;--pri:#0b6e75;--on:#fff;--sun:#f2b705;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1b27;--card:#142838;--ink:#e8f1f4;--mut:#9fb4c2;--line:#2a4254;--pri:#4cc3bd;--on:#06212a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1b27;--card:#142838;--ink:#e8f1f4;--mut:#9fb4c2;--line:#2a4254;--pri:#4cc3bd;--on:#06212a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.8 Alexandria,Tahoma,sans-serif}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px;border-bottom:1px solid var(--line);background:var(--card)}
+main{max-width:720px;margin:auto;padding:20px 16px 50px}h1{font-size:1.7rem;line-height:1.6}h2{font-size:1.3rem}h3{font-size:1.05rem;margin-top:24px}
+button,.btn{font:inherit;border:0;border-radius:10px;padding:8px 18px;background:var(--pri);color:var(--on);cursor:pointer;white-space:nowrap;text-decoration:none}
+nav button{background:none;color:var(--mut);padding:4px 10px}nav button.on{background:var(--pri);color:var(--on)}button:disabled{opacity:.45;cursor:default}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}.mut{color:var(--mut)}
+input,textarea,select{font:inherit;width:100%;padding:9px;margin:4px 0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+label.o{display:block;cursor:pointer}label.o input{width:auto;margin-inline-end:8px}
+.path{list-style:none;padding:0}.path li{display:flex;gap:12px;align-items:center;border-inline-start:4px solid var(--line);padding:10px 14px}.path li.done{border-color:var(--sun)}.path li.open{border-color:var(--pri)}.path span{flex:1}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);box-shadow:0 2px 14px #0a2a4a1f}
+.brand{display:flex;gap:10px;align-items:center;justify-content:center;font-weight:700;padding:10px}.brand i{font-style:normal;font-size:1.5rem;color:var(--sun)}
+nav{border:0;padding:0 10px 10px;scrollbar-width:none}nav button{border-radius:30px}
+h2{border-inline-start:6px solid var(--sun);padding-inline-start:12px}
+.hero{background:radial-gradient(circle at 50% 30%,#15587a,#081b33 75%);color:#fff;border-radius:28px;padding:8px 18px 24px;text-align:center}
+.hero h1{margin:4px 0;font-size:1.55rem}.hero .mut{color:#b9d4e4}.hero button{background:var(--sun);color:#10263a;font-weight:700;font-size:1.1rem;padding:10px 34px;border-radius:30px}
+.box{border-radius:18px;box-shadow:0 4px 16px #0a2a4a12}fieldset legend{font-weight:700;float:right;width:100%;margin-bottom:8px}fieldset label{clear:both}
+label.o{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}label.o:has(:checked){border-color:var(--pri);box-shadow:inset 0 0 0 1px var(--pri)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.grid div{background:var(--card);border-radius:16px;padding:14px;border-top:5px solid var(--c)}.grid b{display:block;font-size:1.5rem;color:var(--c)}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;display:flex;gap:12px;align-items:center;margin:10px 0}.steps li::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:var(--on);font-weight:700}
+.path li{background:var(--card);border-radius:14px;margin:10px 0}summary{cursor:pointer}:focus-visible{outline:3px solid var(--sun)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}.tabs button{padding:6px 2px}button.alt{background:var(--card);color:var(--pri);border:1px solid var(--pri)}
+.lvl{color:#fff;border-radius:22px;padding:16px;text-align:center}.lvl span{font-size:2.4rem;display:block}.lvl h2{border:0;padding:0;margin:4px 0;text-shadow:0 1px 3px #0006}.lvl p{margin:0;text-shadow:0 1px 2px #0008}
+.path em{font-style:normal;width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:1.3rem}.path li{border-inline-start-width:6px}
+.tabs{position:sticky;top:calc(env(safe-area-inset-top,0px) + 108px);background:var(--bg);padding:8px 0;z-index:5}
+.no{border-inline-start:6px solid #d0466b}.yes{border-inline-start:6px solid #1f9d63}.cd{min-height:190px;border-top:5px solid var(--sun)}button{transition:transform .1s}button:active{transform:scale(.96)}
+nav{position:fixed;bottom:0;inset-inline:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));overflow:visible}
+nav button{border-radius:14px;font-size:.75rem;line-height:1.5}nav button span{display:block;font-size:1.35rem}main{padding-bottom:110px}
+.tabs{top:calc(env(safe-area-inset-top,0px) + 52px)}fieldset{border:2px solid var(--line);border-radius:18px;background:var(--card);padding:14px;margin:0;min-width:0}label.o{padding:12px}
+.qn{display:flex;justify-content:space-between;align-items:center;margin:12px 0 8px}
+.tile{display:grid;grid-template-columns:auto 1fr;column-gap:14px;width:100%;text-align:start;background:var(--card);color:var(--ink);border:1px solid var(--line);margin:10px 0;padding:16px;white-space:normal}.tile span{grid-row:span 2;font-size:2rem;align-self:center}
+.qz+button,.qz+p+button{width:100%;margin-top:18px;padding:12px}
+.lvl{padding:10px 14px}.lvl span{display:inline;font-size:1.5rem;margin-inline-end:8px}.lvl p{display:none}.lvl h2{font-size:1.15rem}
+.tile.one{display:block}.tile.sel{border:2px solid var(--pri)}
+.box{overflow-wrap:anywhere}
+header{background:linear-gradient(120deg,#081b33,#0b6e75);color:#fff}
+body{background-image:radial-gradient(circle at 100% 0,#0b6e7518,transparent 45%),radial-gradient(circle at 0 60%,#f2b70514,transparent 40%);background-attachment:fixed}
+.hero{box-shadow:0 14px 30px #081b3340}.hero button{box-shadow:0 6px 0 #a97d00}.hero button:active{box-shadow:0 2px 0 #a97d00}
+h2{border:0;padding:0;margin-top:30px}h2::after{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--sun);margin-top:4px}.lvl h2::after,.me h2::after{display:none}
+.grid div{box-shadow:0 8px 20px #0a2a4a18;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 16%,var(--card)),var(--card))}.grid div:last-child:nth-child(odd){grid-column:1/-1}
+.box{box-shadow:0 8px 22px #0a2a4a14}button{font-weight:700}
+.me{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,#081b33,#15587a);color:#fff;border-radius:24px;padding:18px;margin-bottom:14px}.me h2{margin:0;font-size:1.2rem}
+.ring{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#0c2440 58%,transparent 60%),conic-gradient(var(--sun) calc(var(--p)*1%),#ffffff30 0)}
+.path li{border:1px solid var(--line);border-inline-start:6px solid var(--line);box-shadow:0 6px 16px #0a2a4a12}.path li.done{border-inline-start-color:var(--sun)}.path li.open{border-color:var(--pri);border-width:2px 2px 2px 2px;border-inline-start-width:6px}
+.steps li{background:var(--card);border-radius:16px;padding:10px 12px;box-shadow:0 4px 14px #0a2a4a10}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.stats div{background:var(--card);border-radius:16px;text-align:center;padding:10px 4px;font-size:.75rem;box-shadow:0 8px 20px #0a2a4a18}.stats b{display:block;font-size:1.6rem;color:var(--pri)}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.badges div{background:var(--card);border-radius:16px;text-align:center;padding:8px 4px;font-size:.72rem;opacity:.4;filter:grayscale(1)}.badges div.got{opacity:1;filter:none;box-shadow:0 0 0 2px var(--sun)}.badges span{display:block;font-size:1.7rem}
+@media(min-width:700px){nav{max-width:520px;margin:auto;border-radius:20px 20px 0 0}main{max-width:820px}}
+.brand .ic{background:#ffffff22;color:#fff;padding:4px 10px;border-radius:12px;font-size:.9rem}.brand .ic:first-of-type{margin-inline-start:auto}.brand{padding:10px 12px;font-size:.95rem}
+.tabs{top:var(--hh,76px)}
+</style><style>
+/* ===== طبقة التصميم والحركة ===== */
+#fxbar{position:fixed;top:0;inset-inline:0;height:3px;background:var(--sun);transform:scaleX(0);transform-origin:right;z-index:50;pointer-events:none}
+header{background-size:220% 100%;animation:fxflow 12s ease-in-out infinite alternate;border-radius:0 0 20px 20px}
+@keyframes fxflow{to{background-position:100% 0}}
+.brand i{display:inline-block;animation:fxspin 9s linear infinite}
+@keyframes fxspin{to{transform:rotate(360deg)}}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-60px;z-index:-1;background:radial-gradient(1.5px 1.5px at 20% 30%,#fff 50%,transparent),radial-gradient(1px 1px at 70% 60%,#9fe 50%,transparent),radial-gradient(2px 2px at 45% 80%,#ffd86b 50%,transparent),radial-gradient(1px 1px at 85% 15%,#fff 50%,transparent);background-size:130px 130px,90px 90px,170px 170px,110px 110px;opacity:.55;animation:fxstars 14s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;top:8%;left:50%;width:240px;height:240px;margin-left:-120px;border-radius:50%;z-index:-1;background:radial-gradient(#4cc3bd66,transparent 70%);animation:fxpulse 4s ease-in-out infinite}
+@keyframes fxstars{to{transform:translate(35px,-45px)}}
+@keyframes fxpulse{50%{transform:scale(1.35);opacity:.45}}
+.hero h1{background:linear-gradient(100deg,#fff 35%,#ffd86b 50%,#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fxshine 6s linear infinite}
+@keyframes fxshine{from{background-position:100% 0}to{background-position:-150% 0}}
+button{position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,background-color .25s}
+.hero button::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(90deg,transparent,#fff9,transparent);transform:skewX(-20deg);animation:fxsweep 3.5s infinite}
+@keyframes fxsweep{45%,100%{left:130%}}
+.fxr{position:absolute;border-radius:50%;background:currentColor;opacity:.25;pointer-events:none;animation:fxripple .6s ease-out forwards}
+@keyframes fxripple{from{transform:scale(0)}to{transform:scale(1);opacity:0}}
+.tile,.grid div,.path li,.steps li,.stats div{transition:transform .25s,box-shadow .25s}
+.tile:active,.grid div:active,.path li:active{transform:scale(.97)}
+@media(hover:hover){.tile:hover,.grid div:hover,.stats div:hover,.steps li:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0a2a4a2b}.path li:hover{transform:translateX(-5px)}}
+.tile span{display:inline-block;animation:fxfloat 3.5s ease-in-out infinite}
+.path li.open em{animation:fxfloat 2s ease-in-out infinite}
+.badges div.got span{display:block;animation:fxfloat 3s ease-in-out infinite}
+@keyframes fxfloat{50%{transform:translateY(-5px)}}
+nav{backdrop-filter:blur(14px);background:color-mix(in srgb,var(--card) 85%,transparent);box-shadow:0 -6px 24px #0a2a4a1f}
+nav button.on span{animation:fxhop .5s}
+@keyframes fxhop{40%{transform:translateY(-7px) scale(1.2)}}
+.st:not([hidden]),.cd:not([hidden]),.qz fieldset:not([hidden]){animation:fxin .45s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes fxin{from{opacity:0;transform:translateX(-30px)}}
+.bar i{background:linear-gradient(90deg,var(--sun),var(--pri));transition:width .5s}
+label.o{transition:transform .2s,border-color .2s,background .2s}
+label.o:has(:checked){background:color-mix(in srgb,var(--pri) 10%,transparent);transform:scale(1.02)}
+input:focus,textarea:focus,select:focus{border-color:var(--pri);box-shadow:0 0 0 4px color-mix(in srgb,var(--pri) 22%,transparent)}
+.fxc{position:fixed;top:-12px;width:9px;height:14px;z-index:60;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.lp-hero{display:grid;gap:8px;padding:26px 20px 14px;border-radius:28px;color:#fff;background-color:#071a30;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px),radial-gradient(circle at 15% 85%,#0b6e75aa,transparent 55%);background-size:28px 28px,28px 28px,100% 100%;box-shadow:0 24px 50px #071a3045}
+.lp-tag{display:inline-block;font-size:.75rem;padding:4px 14px;border-radius:30px;border:1px solid #ffffff35;background:#ffffff12}
+.lp-hero h1{font-size:clamp(2rem,8vw,2.9rem);line-height:1.45;margin:14px 0 6px}.lp-hero h1 em{font-style:normal;color:#ffd35a}
+.lp-hero p{color:#bcd3e3;margin:6px 0}.lp-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.lp-go{background:#f2b705;color:#10263a;padding:12px 28px;border-radius:14px;box-shadow:0 8px 22px #f2b70550}
+.lp-ghost{background:#ffffff10;color:#fff;border:1px solid #ffffff40;padding:12px 20px;border-radius:14px}
+.lp-lab{text-align:center;min-width:0}#atom{width:100%;max-width:400px;touch-action:pan-y;cursor:grab}#info{font-size:.8rem;min-height:3.6em}
+.stats.lp-stats{margin:-4px 8px 24px;padding:8px 0;gap:0;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 30px #0a2a4a18}
+.stats.lp-stats div{background:none;box-shadow:none;border-radius:0}.stats.lp-stats div+div{border-inline-start:1px solid var(--line)}
+.lp-els{display:grid;gap:10px}.lp-els details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;transition:border-color .25s,box-shadow .25s}
+.lp-els details[open]{border-color:var(--c);box-shadow:0 10px 26px color-mix(in srgb,var(--c) 25%,transparent)}
+.lp-els summary{display:flex;align-items:center;gap:14px;list-style:none}.lp-els summary::after{content:"+";margin-inline-start:auto;font-size:1.5rem;color:var(--c);transition:transform .3s}.lp-els details[open] summary::after{transform:rotate(45deg)}
+.lp-el{position:relative;flex:none;width:58px;height:58px;display:grid;place-items:center;font-size:1.6rem;border-radius:14px;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}.lp-el small{position:absolute;top:0;inset-inline-start:5px;font-size:.65rem;color:var(--c);font-weight:700}
+.lp-els p{margin:10px 0 0;color:var(--mut)}
+.lp-road{list-style:none;padding:0;counter-reset:r}.lp-road li{counter-increment:r;position:relative;padding:0 58px 22px 0}
+.lp-road li::before{content:counter(r);position:absolute;right:0;top:0;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:var(--on);font-weight:700;box-shadow:0 0 0 6px color-mix(in srgb,var(--pri) 18%,transparent)}
+.lp-road li:not(:last-child)::after{content:"";position:absolute;right:19px;top:46px;bottom:6px;width:2px;background:linear-gradient(var(--pri),var(--line))}
+.lp-road b{display:block}.lp-road span{color:var(--mut);font-size:.9rem}
+.lp-time{display:flex;gap:3px;height:16px}.lp-time i,.lp-key span::before{background:#1587c9;border-radius:6px}.lp-time i:nth-child(2),.lp-key span:nth-child(2)::before{background:#0b6e75}.lp-time i:nth-child(3),.lp-key span:nth-child(3)::before{background:#f2b705}
+.lp-key{display:grid;gap:4px;margin-top:12px;font-size:.85rem}.lp-key span::before{content:"";display:inline-block;width:10px;height:10px;margin-inline-end:8px}
+.lp-end{margin-top:30px;text-align:center;border-radius:26px;padding:24px 18px;color:#fff;background:linear-gradient(130deg,#081b33,#0b6e75)}.lp-end h3{margin:0;font-size:1.25rem}
+@media(min-width:700px){.lp-hero{grid-template-columns:1fr 1fr;align-items:center;padding:34px}}
+</style>
+<style>
+.lp-hero,.lp-hero.lp-v2{display:block;text-align:center;padding:0 0 26px;overflow:hidden;background:radial-gradient(ellipse at 50% 28%,#123d6b,#061327 55%,#02060f);box-shadow:0 26px 60px #02060f66}
+#lab3d{height:clamp(320px,62vw,460px);cursor:grab;touch-action:pan-y}#lab3d canvas{display:block;width:100%;height:100%}
+.lp-v2 .lp-text{padding:0 18px}.lp-v2 .lp-cta{justify-content:center}
+.lp-v2 h1{font-size:clamp(1.7rem,7vw,2.7rem);margin:10px 0}
+.lp-keys{display:flex;justify-content:center;gap:10px}.lp-keys button{width:42px;height:42px;padding:0;border-radius:50%;background:#ffffff12;border:1px solid #ffffff40;color:#fff}
+.lp-v2 #info{margin:10px 16px;font-size:.85rem}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== الهوية الفخمة: كحلي وذهبي ===== */
+:root{--bg:#f7f3ea;--card:#fffdf8;--ink:#111c33;--mut:#5d6578;--line:#e6dcc4;--pri:#14325c;--on:#fff;--sun:#c9a24b;--gold:linear-gradient(135deg,#f7e3a1,#c9a24b 45%,#f3d98b 70%,#a67c2e)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060b18;--card:#0f182c;--ink:#f1ead9;--mut:#a7aec0;--line:#2b3450;--pri:#e3c172;--on:#0a1020}}
+:root[data-theme=dark]{--bg:#060b18;--card:#0f182c;--ink:#f1ead9;--mut:#a7aec0;--line:#2b3450;--pri:#e3c172;--on:#0a1020}
+body{background-image:radial-gradient(circle at 100% 0,#c9a24b22,transparent 42%),radial-gradient(circle at 0 70%,#2a5ea820,transparent 40%)}
+h1,h2,h3,.brand,legend,.lp-tag{font-family:"Reem Kufi",Alexandria,Tahoma,sans-serif}
+h2{font-size:1.5rem}h2::after{width:72px;height:3px;background:var(--gold)}
+header{background:linear-gradient(120deg,#050a17,#132a52 50%,#050a17);background-size:220% 100%;border-bottom:1px solid #c9a24b80;box-shadow:0 8px 30px #0005}
+.brand{font-size:1.05rem;color:#f5dc97}.brand .ic{color:#f5dc97;border:1px solid #c9a24b66;background:#ffffff0d}
+.box,.tile,.stats div,.steps li,.path li,.badges div,.grid div,.lp-els details,fieldset{background-color:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px #0a122614,inset 0 1px 0 #ffffff14}
+.box,.tile,fieldset,.lp-els details{border-radius:20px}
+.box:not(.no,.yes,.cd){border-top:2px solid #c9a24baa}
+.grid div{border-top:4px solid var(--c)}
+button:not(.alt,.ic,.tile,.lp-ghost,nav button,.lp-keys button),.btn{background:var(--gold);color:#17120a;border-radius:14px;box-shadow:0 8px 20px #c9a24b40}
+button.alt{border-color:var(--sun);color:var(--ink);border-radius:14px}
+.tile:not(.one){border-inline-start:4px solid var(--sun)}
+.tile span{width:58px;height:58px;display:grid;place-items:center;border-radius:16px;font-size:1.7rem;background:#c9a24b1f;border:1px solid #c9a24b66}
+input,textarea,select{border-radius:14px;padding:12px 14px}
+label.o{border-radius:14px}label.o:has(:checked){border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun);background:#c9a24b1c}
+input[type=radio],input[type=checkbox]{accent-color:#c9a24b}
+nav{background:#081024ee;border-top:1px solid #c9a24b70}nav button{color:#a7aec0}
+nav button.on{background:var(--gold);color:#17120a}
+.me,.lp-end{background:linear-gradient(130deg,#050a17,#16305c);border:1px solid #c9a24b80;color:#fff;box-shadow:0 18px 40px #0004}
+.me h2,.lp-end h3{color:#f5dc97}
+.lvl{border:1px solid #f5dc97aa;box-shadow:0 12px 28px #0003;border-radius:20px}
+.path li{border-inline-start:6px solid var(--line)}.path li.done{border-inline-start-color:var(--sun)}.path li.open{border-color:var(--sun)}
+.path em{border:1px solid #c9a24b66}
+.bar{background:#c9a24b26}.bar i,#fxbar{background:var(--gold)}
+.steps li::before,.lp-road li::before{background:var(--gold);color:#17120a;box-shadow:0 0 0 6px #c9a24b26}
+.lp-road li::after{background:linear-gradient(var(--sun),var(--line))}
+.stats b{color:var(--ink);font-family:"Reem Kufi",sans-serif;font-size:1.9rem}
+.stats.lp-stats{border-color:#c9a24b80}
+.tabs{background:var(--bg)}
+.lp-hero.lp-v2{border:1px solid #c9a24b80;background:radial-gradient(ellipse at 50% 28%,#173763,#081225 55%,#02050d)}
+.lp-v2 h1 em{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.lp-v2 h1{-webkit-text-fill-color:initial;animation:none;background:none;color:#fff}
+summary{font-weight:700}
+</style>
+<style>
+.brand i{animation:none;display:flex}.needle{transform-origin:24px 24px;animation:needle 5s ease-in-out infinite}
+@keyframes needle{0%,100%{transform:rotate(-24deg)}45%{transform:rotate(30deg)}70%{transform:rotate(-6deg)}}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+#splash{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:14px;background:radial-gradient(circle,#173763,#02050d 70%);color:#f5dc97;font:700 1.35rem "Reem Kufi",Alexandria,sans-serif;text-align:center;padding:20px;pointer-events:none;animation:bye .6s 1.5s forwards}
+#splash svg{width:110px;height:110px;animation:pop .9s cubic-bezier(.2,1.4,.4,1) backwards}
+#splash i{width:140px;height:2px;background:var(--gold);animation:line 1.4s ease-out backwards}
+@keyframes bye{to{opacity:0;visibility:hidden}}@keyframes pop{from{transform:scale(.3) rotate(-180deg);opacity:0}}@keyframes line{from{transform:scaleX(0)}}
+.box,.tile,.lp-els details,.path li,.steps li,.grid div{background-image:radial-gradient(260px circle at var(--mx,-300px) var(--my,-300px),#c9a24b26,transparent 70%)}
+.lp-hero.lp-v2{border:2px solid transparent;background:radial-gradient(ellipse at 50% 28%,#173763,#081225 55%,#02050d) padding-box,var(--gold) border-box}
+.lp-keys button{border-color:#e3c17299;color:#f5dc97;font-family:"Reem Kufi",sans-serif}
+.lp-v2 h1{font-size:clamp(2rem,8vw,3.2rem);line-height:1.5}
+h2{display:table;margin-inline:auto;text-align:center}h2::after{margin:8px auto 0}.me h2,.lvl h2{display:block;margin:0;text-align:start}.lvl h2{text-align:center}
+::selection{background:#c9a24b66}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#a68a48;border-radius:9px}
+@media(prefers-reduced-motion:reduce){#splash{display:none}}
+</style>
+<style>.ckq{margin-top:14px;padding-top:12px;border-top:1px dashed var(--sun)}.ckq .ck{display:block;width:100%;margin:8px 0;white-space:normal;text-align:start}.ck.good{border-color:#1f9d63;background:#1f9d6333}.ck.bad{border-color:#d0466b;background:#d0466b33}.ckq span{display:block;min-height:1.8em}</style>
+<style>
+.st .cd{position:relative;padding:22px 18px;border:1px solid #c9a24b80;border-top:5px solid var(--sun);border-radius:24px}
+.cd>small{display:inline-block;padding:2px 14px;border-radius:30px;background:#c9a24b26;color:var(--ink)}
+.cd h3{font-size:1.35rem;margin:12px 0 6px}.cd>p{font-size:1.05rem;line-height:2.1}
+.simple{padding:12px 16px;border-radius:18px;background:linear-gradient(135deg,#c9a24b30,#c9a24b0d);border-inline-start:5px solid var(--sun)}.simple b{display:block}
+.tf{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ckq .tf .ck{text-align:center}
+#prv,#nxt{min-width:44%;padding:12px}
+.tabs button{border-radius:14px;min-height:44px}
+.st>.box{line-height:2}
+</style>
+<style>
+/* واجهة أبسط */
+.lp-hero.lp-v2{border-radius:32px;padding-bottom:34px}.lp-v2 h1{margin:18px 0 8px}.lp-v2 .lp-go{min-width:220px;font-size:1.1rem}
+.lp-v2 #info{color:#9fb6cc;min-height:3.6em}
+.s-meta{text-align:center;color:var(--mut);margin:22px 0 36px;font-size:.9rem}.s-meta i{color:var(--sun);font-style:normal;margin:0 8px;font-size:.6rem}
+main h2{margin-top:40px;margin-bottom:18px}
+.s-list{border:1px solid #c9a24b66;border-radius:24px;background:var(--card);padding:2px 18px}
+.s-list details+details{border-top:1px solid var(--line)}
+.s-list summary{display:flex;gap:14px;align-items:center;padding:15px 0;list-style:none}
+.s-list summary span{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--sun);font-family:"Reem Kufi",sans-serif}
+.s-list summary::after{content:"‹";margin-inline-start:auto;color:var(--sun);font-size:1.6rem;transition:transform .25s}.s-list details[open] summary::after{transform:rotate(-90deg)}
+.s-list p{margin:0 0 16px;color:var(--mut)}
+.s-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.s-steps div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 6px;font-size:.85rem}.s-steps span{display:block;font-size:1.9rem;margin-bottom:6px}
+.s-about{display:block;margin:18px auto}
+#splash{animation-delay:.8s}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* لمسة ملكية: أسود وذهبي */
+:root{--gold:linear-gradient(135deg,#fbeec1,#c6a15b 40%,#f1dca0 65%,#8f6b28)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07080c;--card:#101218;--line:#2c281d;--sun:#c6a15b;--pri:#dfc487}}
+:root[data-theme=dark]{--bg:#07080c;--card:#101218;--line:#2c281d;--sun:#c6a15b;--pri:#dfc487}
+h1,h2,h3,.brand,legend,.s-list summary,.s-steps b{font-family:"El Messiri",Alexandria,serif!important}
+h2::after{width:130px!important;height:11px!important;border-radius:0!important;background:linear-gradient(45deg,transparent 35%,#c6a15b 36% 64%,transparent 65%) center/11px 11px no-repeat,linear-gradient(90deg,transparent,#c6a15b,transparent) center/100% 1px no-repeat!important}
+header{background:#08090d!important;animation:none;border-bottom:1px solid #c6a15b66}
+.lp-hero.lp-v2{border-radius:180px 180px 28px 28px;background:radial-gradient(ellipse at 50% 30%,#1d2438,#0a0c14 60%,#050609) padding-box,var(--gold) border-box;box-shadow:0 0 0 6px var(--bg),0 0 0 7px #c6a15b55,0 30px 70px #0007;margin:8px}
+.lp-v2 h1{font-size:clamp(2.2rem,9vw,3.4rem)}
+.lp-v2 .lp-go{border-radius:4px!important;letter-spacing:0;box-shadow:0 0 0 4px #0a0c14,0 0 0 5px #c6a15b88,0 12px 30px #c6a15b40}
+.s-list,.s-steps div,.box,.tile,.st .cd,fieldset{border-radius:10px!important;outline:1px solid #c6a15b40;outline-offset:-6px}
+.s-steps{counter-reset:z}.s-steps div{counter-increment:z;padding:22px 8px}.s-steps span{font-size:0!important;width:44px;height:44px;margin:0 auto 14px!important;display:grid;place-items:center;transform:rotate(45deg);border:1px solid var(--sun)}
+.s-steps span::before{content:counter(z);font:700 1.2rem "El Messiri",serif;color:var(--ink);transform:rotate(-45deg)}
+.s-meta{letter-spacing:0;border-block:1px solid #c6a15b55;padding:12px 0}
+nav{background:#08090df2!important}nav button.on{background:none!important;color:#f1dca0!important;box-shadow:inset 0 2px 0 #c6a15b;border-radius:0}
+</style>
+</head><body><div id="splash" aria-hidden="true"><svg viewBox='0 0 48 48' width='38' height='38' aria-hidden='true'><circle cx='24' cy='24' r='21' fill='none' stroke='#e3c172' stroke-width='2'/><circle cx='24' cy='24' r='17' fill='none' stroke='#e3c17266' stroke-dasharray='1 4' stroke-width='3'/><g class='needle'><path d='M24 8l5 16H19z' fill='#f7e3a1'/><path d='M24 40l-5-16h10z' fill='#7d8bb0'/></g><circle cx='24' cy='24' r='2.5' fill='#0a1020'/></svg><div>بوصلة للتعلم الرقمي للمدرسين</div><i></i></div><header><div class="brand"><i><svg viewBox='0 0 48 48' width='38' height='38' aria-hidden='true'><circle cx='24' cy='24' r='21' fill='none' stroke='#e3c172' stroke-width='2'/><circle cx='24' cy='24' r='17' fill='none' stroke='#e3c17266' stroke-dasharray='1 4' stroke-width='3'/><g class='needle'><path d='M24 8l5 16H19z' fill='#f7e3a1'/><path d='M24 40l-5-16h10z' fill='#7d8bb0'/></g><circle cx='24' cy='24' r='2.5' fill='#0a1020'/></svg></i>بوصلة للتعلم الرقمي للمدرسين<button class="ic" onclick="font()" aria-label="تغيير حجم الخط">أ+</button><button class="ic" onclick="theme()" aria-label="الوضع الليلي أو النهاري">◐</button></div></header><nav id="nav"></nav><main id="m"></main>
+<script>
+const Q=(q,a,b,c)=>[q,a,b,c]; // الإجابة الصحيحة أولًا
+const L=[
+{n:"الكفايات الرقمية",d:"توظيف الأدوات الرقمية والمحاكاة والمختبرات الافتراضية في دمج مفاهيم العلوم.",
+e:["استخدم محاكاة PhET لاستكشاف تحولات الطاقة، وربطها بالبناء الضوئي.","اجمع بيانات درجة الحرارة في جدول إلكتروني ومثّلها بيانيًا."],
+t:"خطط نشاطًا قصيرًا يستخدم محاكاة أو أداة رقمية في درس علوم متكاملة، وحدد دور الطالب.",
+pre:[Q("أفضل استخدام للمحاكاة الرقمية هو","أن يغيّر الطالب المتغيرات ويستنتج","عرضها دون تفاعل","استبدال كل التجارب بها"),Q("لتمثيل تغير الحرارة مع الزمن نستخدم","التمثيل البياني الخطي","الخريطة الذهنية","السحابة اللفظية")],
+q:[Q("متى يكون المختبر الافتراضي مناسبًا بصفة خاصة؟","عندما تكون التجربة خطرة أو مكلفة","عندما نريد تقليل مشاركة الطلاب","عندما لا يوجد هدف للدرس"),Q("المعيار الأول لاختيار أداة رقمية","خدمتها لهدف التعلم","كثرة مؤثراتها","حداثة ظهورها")]},
+{n:"استخدام الذكاء الاصطناعي",d:"كتابة أوامر واضحة، ومراجعة المخرجات، وتوظيفها في التدريس.",
+e:["أمر جيد: «اشرح دورة الكربون لطلاب الصف الأول الثانوي بمثال من البيئة المصرية».","راجع أي معلومة علمية من الكتاب المدرسي أو مصدر موثوق."],
+t:"اكتب أمرًا لأداة ذكاء اصطناعي لدرس من اختيارك، ثم سجّل ما راجعته أو عدّلته في الناتج.",
+pre:[Q("الأمر (Prompt) الأفضل يتضمن","الصف والهدف وشكل الناتج","اسم الموضوع فقط","أكبر عدد من الكلمات"),Q("مخرجات الذكاء الاصطناعي","تحتاج إلى مراجعة المعلم","صحيحة دائمًا","لا يمكن تعديلها")],
+q:[Q("إذا جاء الرد عامًا، فالأنسب","إضافة سياق ومعايير للأمر","قبوله كما هو","تكرار الأمر نفسه"),Q("«الهلوسة» تعني","معلومات مختلقة تبدو مقنعة","بطء الأداة","رفض الإجابة")]},
+{n:"التصميم والتخطيط التعليمي",d:"بناء دروس متكاملة تربط الأهداف بالأنشطة والتقويم.",
+e:["موضوع «الماء»: خواصه الكيميائية، ودوره الحيوي، وكثافته فيزيائيًا.","ابدأ بالهدف، ثم دليل تحققه، ثم النشاط."],
+t:"صمّم خطة مختصرة لدرس متكامل: هدف، ونشاط، وتقويم، والعلوم التي يربطها.",
+pre:[Q("الهدف القابل للقياس هو","أن يفسر الطالب طفو الأجسام","أن يفهم الطالب الكثافة","شرح درس الكثافة"),Q("الدرس المتكامل","يربط عدة علوم حول ظاهرة واحدة","يعرض كل علم منفصلًا","يركز على الحفظ")],
+q:[Q("في التصميم العكسي نبدأ بـ","نواتج التعلم المرجوة","الأنشطة","العرض التقديمي"),Q("التمايز يعني","تنويع الدعم حسب احتياج الطلاب","نشاطًا واحدًا للجميع","فصل الطلاب دائمًا")]},
+{n:"القياس والتقويم وتحليل التعلم",d:"تقويم تشخيصي وتكويني وختامي، وقراءة النتائج لتعديل التدريس.",
+e:["بطاقة خروج بسؤالين بعد درس الخلية.","إذا أخطأ أغلب الطلاب في سؤال واحد فأعد تناول المفهوم بطريقة مختلفة."],
+t:"أعد ثلاثة أسئلة متدرجة لدرس، واذكر كيف ستتصرف حسب النتائج.",
+pre:[Q("التقويم التكويني يتم","أثناء التعلم لتحسينه","في نهاية العام فقط","قبل تسجيل الطلاب"),Q("سلم التقدير (Rubric) يفيد في","تقييم الأداء بمعايير واضحة","حساب الغياب","ترتيب المقاعد")],
+q:[Q("التقويم التشخيصي هدفه","معرفة الخبرات السابقة","منح الدرجة النهائية","مكافأة المتفوقين"),Q("تحليل الأسئلة يساعد على","تحديد المفاهيم الصعبة","إطالة الاختبار","إلغاء التغذية الراجعة")]},
+{n:"الأخلاقيات والاستخدام المسؤول",d:"حماية بيانات الطلاب، وتجنب التحيز، والنزاهة، والشفافية.",
+e:["لا تكتب أسماء الطلاب أو درجاتهم في أدوات عامة.","أخبر طلابك متى استخدمت الذكاء الاصطناعي، وعلّمهم التوثيق."],
+t:"ضع أربع قواعد لاستخدام طلابك للذكاء الاصطناعي، مع سبب كل قاعدة.",
+pre:[Q("رفع درجات الطلاب بأسمائهم لأداة عامة","انتهاك محتمل للخصوصية","إجراء آمن دائمًا","مطلوب للتحليل"),Q("القرار النهائي في تقييم الطالب","مسؤولية المعلم","للأداة وحدها","للطلاب وحدهم")],
+q:[Q("للكشف عن التحيز في المحتوى المولّد","أراجعه من وجهات متعددة","أثق به لأنه آلي","أنشره فورًا"),Q("النزاهة الأكاديمية تتطلب","الإفصاح عن المساعدة المستخدمة","إخفاء المصدر","منع التقنية دائمًا")]}];
+const X=[[["السبورة التفاعلية تفيد أكثر عندما","يشارك الطلاب في التعامل معها","تستخدم لعرض النص فقط","يعمل عليها المعلم وحده"],["لحماية حسابك التعليمي","استخدم كلمة مرور قوية ومختلفة","شارك كلمة المرور مع زميل","استخدم تاريخ ميلادك"],["لجمع إجابات سريعة وتحليلها نستخدم","النماذج الإلكترونية","ملف صور","مشغل الفيديو"],["عند تعطل الإنترنت أثناء الدرس","أنتقل إلى خطة بديلة جاهزة","ألغي الدرس","أنتظر حتى يعود"],["قبل استخدام فيديو من الإنترنت","أتحقق من دقته ومناسبته","أكتفي بعدد مشاهداته","أعرضه دون مشاهدته"],["في الجدول الإلكتروني نحسب المتوسط بدالة","AVERAGE","COUNT","MAX"]],[["الذكاء الاصطناعي التوليدي","ينتج محتوى من أنماط تعلمها","يفكر مثل الإنسان تمامًا","يبحث في كتاب المدرسة فقط"],["قبل تنفيذ تجربة اقترحها الذكاء الاصطناعي","أراجع أمانها وصحتها","أنفذها مباشرة","أترك الطلاب يقررون"],["إذا ذكرت الأداة مرجعًا علميًا","أتأكد من وجوده فعلًا","أنقله كما هو","أعده صحيحًا دائمًا"],["لتبسيط شرح ناتج من الأداة","أطلب تبسيطه وأحدد الصف","أغلق الأداة","أحذف نصفه عشوائيًا"],["إعطاء الأداة مثالًا للشكل المطلوب","يقرب الناتج مما أريد","يمنعها من الرد","لا يؤثر أبدًا"]],[["نواتج التعلم تصف","ما يستطيع الطالب فعله","ما سيقوله المعلم","عدد صفحات الدرس"],["التعلم بالاستقصاء يبدأ غالبًا بـ","سؤال أو ظاهرة محيرة","حل الواجب","الاختبار النهائي"],["دورة التعلم الخماسية تبدأ بمرحلة","التهيئة وإثارة الاهتمام","التقويم الختامي","التوسع"],["المشروع المتكامل الجيد","يعالج مشكلة واقعية","يقتصر على نسخ معلومات","ينفذه ولي الأمر"],["توزيع زمن الحصة ينبغي أن","يترك وقتًا كافيًا لنشاط الطلاب","يخصص كله للشرح","يحدد بعد انتهائها"]],[["صدق الاختبار يعني أنه","يقيس ما وضع لقياسه","سهل التصحيح","طويل"],["التغذية الراجعة الفعالة","محددة وتوضح خطوة التحسين","درجة فقط","تقارن الطالب بزملائه"],["ثبات الاختبار يعني","اتساق نتائجه عند تكراره","سهولة أسئلته","جمال تنسيقه"],["سؤال «صمم تجربة» يقيس","مهارات تفكير عليا","التذكر فقط","سرعة الكتابة"],["إذا كان متوسط الفصل منخفضًا في مهارة","أعيد تدريسها بأسلوب مختلف","أتجاوزها","ألوم الطلاب"]],[["صور الطلاب في المنصات العامة","تحتاج إلى إذن ولي الأمر","متاحة للنشر دائمًا","ملك للمعلم"],["الشفافية تعني","إخبار المستفيدين باستخدام الأداة","إخفاء استخدامها","استخدامها دون مراجعة"],["أداة تعطي أمثلة لبيئة واحدة فقط","قد يكون فيها تحيز أراجعه","محايدة تمامًا","أفضل من غيرها"],["إذا شككت أن طالبًا نقل من أداة ذكية","أناقشه في عمله قبل الحكم","أرسبه فورًا","أتجاهل الأمر"],["العدالة في استخدام التقنية","توفر بديلًا لمن لا يملك جهازًا","تفيد أصحاب الأجهزة فقط","تلغي الأنشطة الورقية"]]];L.forEach((l,i)=>{l.pre.push(...X[i].slice(0,2));l.q.push(...X[i].slice(2))});
+const EX=["الكفاية الرقمية هي اختيار الأداة المناسبة لهدف التعلم ثم توظيفها بأمان. ابدأ بالهدف، ثم اختر محاكاة أو نموذجًا أو جدول بيانات يجعل الطالب يجرّب ويلاحظ ويستنتج، وجهّز بديلًا إذا تعطلت التقنية.","الأداة التوليدية مساعد للمعلم وليست مرجعًا علميًا. اكتب أمرًا فيه الصف والهدف والقيود، ثم راجع الناتج من حيث الدقة والمناسبة والأمان، وعدّله قبل استخدامه.","ابدأ بناتج التعلم، ثم حدد دليل تحققه، ثم صمم النشاط. في العلوم المتكاملة اختر ظاهرة واحدة وحلّلها من أكثر من علم، واترك للطلاب وقتًا للاستقصاء.","قوّم قبل الدرس لتعرف الخبرات السابقة، وأثناءه لتعديل التدريس، وبعده للحكم على التعلم. اقرأ النتائج سؤالًا سؤالًا، وقدّم تغذية راجعة تحدد الخطوة التالية.","احمِ بيانات الطلاب، وافحص المحتوى من حيث التحيز، وأفصح عن استخدام الأداة، وضع قواعد واضحة للطلاب. الحكم النهائي على تعلمهم مسؤوليتك."];
+const LS=[[["اختر الأداة من الهدف","ابدأ بسؤال: ماذا سيفعل الطالب؟ الأداة الجيدة هي التي تخدم هدف التعلم، لا الأحدث ولا الأكثر مؤثرات."],["المحاكاة والمختبر الافتراضي","مناسبان خصوصًا عندما تكون التجربة خطرة أو مكلفة أو لا تُرى بالعين. اجعل الطالب يغيّر المتغيرات ويستنتج."],["البيانات والإجابات","النماذج الإلكترونية تجمع إجابات سريعة وتحللها. وفي الجداول تحسب دالة AVERAGE المتوسط."],["قبل الحصة","شاهد الفيديو كاملًا وتحقق من دقته ومناسبته، وجهّز خطة بديلة إذا انقطع الإنترنت."]],[["كيف تعمل الأداة؟","تنتج محتوى من أنماط تعلمتها، وقد «تهلوس»: تختلق معلومة أو مرجعًا يبدو مقنعًا. تأكد من وجود أي مرجع."],["اكتب أمرًا واضحًا","اذكر الصف والهدف وشكل الناتج. إعطاء مثال للشكل المطلوب يقرّب النتيجة مما تريد."],["حاور وحسّن","إذا جاء الرد عامًا فأضف سياقًا ومعايير. وإذا كان صعبًا فاطلب تبسيطه وحدد الصف."],["راجع قبل الاستخدام","تحقق من الصحة العلمية، وراجع أمان أي تجربة قبل تنفيذها."]],[["ابدأ من النهاية","في التصميم العكسي تحدد نواتج التعلم (ما يستطيع الطالب فعله)، ثم دليل تحققها، ثم الأنشطة."],["دورة التعلم الخماسية","التهيئة وإثارة الاهتمام، ثم الاستكشاف، فالتفسير، فالتوسع، فالتقويم."],["التكامل والمشروعات","المشروع الجيد يعالج مشكلة واقعية تحتاج أكثر من علم، مثل تنقية الماء."],["راعِ الجميع","التمايز هو تنويع الدعم حسب احتياج الطلاب. واترك وقتًا كافيًا في الحصة لنشاطهم."]],[["متى ولماذا نقوّم؟","التشخيصي قبل التعلم لمعرفة الخبرات السابقة، والتكويني أثناءه لتحسينه، والختامي بعده للحكم عليه."],["اختبار جيد","الصدق: يقيس ما وضع لقياسه. الثبات: تتسق نتائجه عند تكراره. وسؤال مثل «صمم تجربة» يقيس تفكيرًا أعلى من التذكر."],["اقرأ النتائج","تحليل الأسئلة يكشف المفاهيم الصعبة. إذا انخفض المتوسط في مهارة فأعد تدريسها بأسلوب مختلف."],["التغذية الراجعة","تكون محددة وتوضح خطوة التحسين، ولا تقتصر على الدرجة."]],[["الخصوصية","لا تدخل بيانات الطلاب في أدوات عامة، ولا تنشر صورهم دون إذن ولي الأمر."],["التحيز","قد تعرض الأداة أمثلة لبيئة أو فئة واحدة. راجع المحتوى من أكثر من وجهة نظر."],["النزاهة والشفافية","أفصح عن استخدامك للأداة وعلّم طلابك ذلك. وعند الشك في نقل طالب ناقشه قبل الحكم."],["العدالة","وفّر بديلًا لمن لا يملك جهازًا، والقرار النهائي في التقييم لك."]]];
+/* ===== توسيع جزء الشرح: أفكار جديدة وسؤال على كل فكرة ===== */
+[
+[["ادمج العلوم بأداة واحدة","محاكاة «تأثير الدفيئة» مثلًا تجمع الفيزياء (الإشعاع) والكيمياء (الغازات) وعلوم الأرض (المناخ) والأحياء (أثره على الكائنات). اطلب من الطلاب توقعًا قبل التشغيل ثم مقارنته بالنتيجة."],["الهاتف معمل صغير","تطبيقات مثل phyphox تقرأ مستشعرات الهاتف كالتسارع والصوت، فيجمع الطلاب بيانات حقيقية ويمثلونها بيانيًا ويفسرونها."]],
+[["هيكل الأمر الجيد","أربعة أجزاء: الدور (أنت معلم علوم)، والمهمة، والسياق (الصف والهدف والزمن)، وشكل الناتج (جدول أو أسئلة)."],["أسئلة متدرجة بالذكاء الاصطناعي","اطلب أسئلة على مستويات: تذكر ثم تطبيق ثم تحليل، مع نموذج الإجابة. ثم حلها بنفسك وصحح الأخطاء قبل توزيعها."]],
+[["هدف يمكن قياسه","استخدم فعلًا يُلاحظ: يفسر، يقارن، يصمم. «يفهم الطالب البناء الضوئي» هدف غامض، و«يفسر أثر شدة الضوء على معدله» هدف واضح."],["السؤال المحوري","سؤال مفتوح من واقع الطالب يقود الدرس، مثل: لماذا تكون المدينة أدفأ من القرية ليلًا؟ إجابته تحتاج أكثر من علم."]],
+[["بطاقة الخروج","سؤال أو سؤالان في آخر دقيقتين يكشفان من فهم ومن يحتاج دعمًا، فتبدأ الحصة التالية بناءً على النتيجة."],["سلم التقدير (Rubric)","جدول يحدد معايير المهمة ووصف كل مستوى أداء. يعرفه الطالب قبل البدء، فيصبح التقييم أعدل وأوضح."]],
+[["انسب لصاحب الحق","الصور والفيديوهات المنشورة ليست كلها متاحة للاستخدام. اذكر المصدر، وتحقق من الترخيص، وعلّم طلابك ذلك."],["السلامة الرقمية","استخدم كلمات مرور قوية ومختلفة، وفعّل التحقق بخطوتين، ولا تفتح روابط مجهولة على أجهزة المدرسة."]]
+].forEach((c,i)=>LS[i].push(...c));
+[
+[["معلم يختار أداة لدرسه. من أين يبدأ؟","من هدف التعلم","من أحدث تطبيق","من أكثر أداة مؤثرات"],["أي تجربة أنسب للمحاكاة؟","تجربة خطرة أو لا تُرى بالعين","قياس طول كتاب","كتابة عنوان الدرس"],["الدالة التي تحسب المتوسط في الجدول","AVERAGE","SUM","COUNT"],["ماذا تجهّز تحسبًا لانقطاع الإنترنت؟","خطة بديلة","إلغاء الحصة","فيديو آخر على الإنترنت"],["ما أفضل خطوة قبل تشغيل المحاكاة؟","أن يتوقع الطلاب النتيجة","أن يحفظوا النتيجة","أن يغلقوا كتبهم فقط"],["ما الذي يقيسه phyphox؟","قراءات مستشعرات الهاتف","درجات الطلاب","حضور الفصل"]],
+[["«الهلوسة» في الذكاء الاصطناعي تعني","اختلاق معلومة تبدو مقنعة","بطء الاستجابة","رفض الإجابة"],["أي أمر أوضح؟","ثلاثة أسئلة عن دورة الماء للأول الثانوي مع الإجابات","اكتب عن الماء","أريد أسئلة"],["الرد جاء عامًا. ماذا تفعل؟","أضيف سياقًا ومعايير","أستخدمه كما هو","أكرر الأمر نفسه"],["قبل تنفيذ تجربة اقترحتها الأداة","أراجع أمانها وصحتها","أنفذها فورًا","أترك الطلاب يجربونها وحدهم"],["أي مما يلي يمثل «شكل الناتج»؟","جدول من ثلاثة أعمدة","أنت معلم علوم","طلاب الأول الثانوي"],["أول ما تفعله بأسئلة ولّدتها الأداة","أحلها وأراجعها","أوزعها مباشرة","أحذف نموذج الإجابة"]],
+[["في التصميم العكسي نبدأ بـ","نواتج التعلم","الأنشطة","الوسائل"],["أول مراحل دورة التعلم الخماسية","التهيئة","التفسير","التقويم"],["أي مشروع يحقق التكامل؟","تصميم مرشح لتنقية الماء","حفظ رموز العناصر","نسخ تعريف الخلية"],["التمايز يعني","تنويع الدعم حسب الاحتياج","نشاط واحد للجميع","فصل المتفوقين دائمًا"],["أي هدف يمكن قياسه؟","يقارن بين التنفس والبناء الضوئي","يعرف الخلية","يهتم بالعلوم"],["السؤال المحوري الجيد","مفتوح ومن واقع الطالب","إجابته نعم أو لا","تعريف من الكتاب"]],
+[["التقويم الذي يسبق التعلم","التشخيصي","الختامي","التكويني"],["الاختبار الصادق هو الذي","يقيس ما وُضع لقياسه","يكون صعبًا","يكون طويلًا"],["متوسط مهارة منخفض. ما الإجراء؟","أعيد تدريسها بأسلوب مختلف","أنتقل لما بعدها","أخصم درجات"],["التغذية الراجعة الفعالة","محددة وتوضح خطوة التحسين","درجة فقط","عبارة «ممتاز» للجميع"],["بطاقة الخروج تُستخدم","في آخر الحصة","في آخر العام","قبل التسجيل بالمدرسة"],["متى يعرف الطالب سلم التقدير؟","قبل بدء المهمة","بعد رصد الدرجة","لا يعرفه"]],
+[["أي تصرف يحمي الخصوصية؟","عدم إدخال بيانات الطلاب في أداة عامة","نشر صورهم دون إذن","مشاركة درجاتهم في مجموعة"],["لماذا نراجع المحتوى للتحيز؟","قد يمثل بيئة أو فئة واحدة","لأنه دائمًا طويل","لأنه لا يُقرأ"],["شككت أن طالبًا نقل من الأداة. ماذا تفعل؟","أناقشه قبل الحكم","أعطيه صفرًا فورًا","أتجاهل دائمًا"],["طالب لا يملك جهازًا","أوفر له بديلًا","أستبعده من النشاط","أطلب منه الغياب"],["قبل استخدام صورة من الإنترنت","أتحقق من الترخيص وأذكر المصدر","أحذف اسم صاحبها","أنسبها لنفسي"],["ما الذي يزيد أمان الحساب؟","التحقق بخطوتين","كلمة مرور واحدة للكل","مشاركة كلمة المرور"]]
+].forEach((qs,i)=>qs.forEach(([q,a,b,c],k)=>{const o=[[a,1],[b,0],[c,0]],r=(i+k)%3;o.push(...o.splice(0,r));
+LS[i][k][1]+=`</p><div class="ckq"><b>✦ اختبر فهمك: ${q}</b>${o.map(([t,ok])=>`<button class="alt ck" data-ok="${ok}">${t}</button>`).join("")}<span role="status"></span></div><p hidden>`}));
+/* ===== شرح مبسط وأسئلة صح وغلط ===== */
+[
+[["قبل ما تختار تطبيق، اسأل: عاوز الطالب يعمل إيه؟","1:الأداة بتتختار على حسب هدف الدرس."],["المحاكاة تجربة على الشاشة: تغيّر وتشوف النتيجة من غير خطر.","0:المحاكاة أفضل لما الطالب يتفرج بس."],["خلّي الجدول يحسب بدالك، وإنت ركّز على معنى الأرقام.","0:دالة AVERAGE بتجمع الأرقام من غير ما تقسمها."],["جرّب بنفسك الأول، وخلي معاك خطة (ب).","1:لازم تشوف الفيديو كله قبل ما تعرضه."],["أداة واحدة ممكن تفتح كلام في أربع علوم.","1:تأثير الدفيئة موضوع بيربط أكتر من علم."],["موبايلك فيه أجهزة قياس جاهزة.","0:الهاتف ما ينفعش يجمع أي بيانات علمية."]],
+[["الأداة بتخمّن الكلام المناسب، فممكن تغلط وهي واثقة.","0:كل مرجع تكتبه الأداة موجود فعلًا."],["كل ما تفاصيلك تزيد، الرد يبقى أقرب للي عاوزه.","1:ذكر الصف والهدف بيحسّن الرد."],["اعتبرها محادثة، مش طلب مرة واحدة.","1:ممكن تطلب من الأداة تبسّط ردها."],["إنت المسؤول، مش الأداة.","0:أي تجربة تقترحها الأداة آمنة."],["قول: إنت مين، عاوز إيه، لمين، وبأي شكل.","1:الدور جزء من الأمر الجيد."],["من السهل للصعب، ومعاهم الإجابة.","0:نوزّع أسئلة الأداة من غير ما نحلها."]],
+[["حدّد هتوصل فين قبل ما تختار الطريق.","0:التصميم العكسي بيبدأ باختيار الأنشطة."],["شوّقهم، جرّبوا، افهموا، طبّقوا، قيّموا.","1:الاستكشاف بييجي قبل التفسير."],["مشكلة من الحياة محتاجة كذا علم.","1:تنقية المياه مشروع تكاملي."],["كل طالب ياخد المساعدة اللي محتاجها.","0:التمايز معناه نفس الدعم للكل."],["لو تقدر تشوفه أو تسمعه، تقدر تقيسه.","0:«يفهم الطالب» هدف سهل قياسه."],["سؤال يخلي الطالب يقول: صحيح، ليه؟","1:السؤال المحوري بيقود الدرس."]],
+[["قبل: يعرفون إيه؟ أثناء: ماشيين إزاي؟ بعد: وصلوا لفين؟","1:التقويم التكويني بيحصل أثناء التعلم."],["صادق يعني بيقيس المطلوب، ثابت يعني نتيجته متقاربة.","0:الثبات معناه إن الاختبار صعب."],["الأرقام بتقول لك تشرح إيه تاني.","1:تحليل الأسئلة بيكشف المفاهيم الصعبة."],["قول له عمل إيه صح ويحسّن إيه.","0:الدرجة لوحدها تغذية راجعة كافية."],["ورقة صغيرة آخر الحصة تقول لك مين فهم.","0:بطاقة الخروج امتحان مدته ساعة."],["الطالب يعرف «الإجابة الممتازة شكلها إيه».","1:سلم التقدير بيخلي التقييم أوضح."]],
+[["أسرار طلابك أمانة.","0:عادي ندخل أسماء ودرجات الطلاب في أي أداة."],["اسأل: مين ناقص من الأمثلة دي؟","1:الأداة ممكن تكون متحيزة."],["قول إنك استخدمتها، وعلّمهم يقولوا.","1:الإفصاح عن استخدام الأداة سلوك صحيح."],["محدش يتظلم عشان ما عندوش جهاز.","0:القرار النهائي في التقييم للأداة."],["مش كل اللي على النت ملكك.","0:أي صورة منشورة نستخدمها من غير مصدر."],["اقفل الباب بقفلين.","1:التحقق بخطوتين بيزود الأمان."]]
+].forEach((lv_,i)=>lv_.forEach(([tip,tf],k)=>{const yes=tf[0]=="1";
+LS[i][k][1]=LS[i][k][1].replace('</p><div class="ckq">',`</p><div class="simple"><b>💡 ببساطة</b>${tip}</div><div class="ckq">`)
+.replace(/<p hidden>$/,`<div class="ckq"><b>✦ صح ولا غلط؟ ${tf.slice(2)}</b><div class="tf"><button class="alt ck" data-ok="${+yes}">✔ صح</button><button class="alt ck" data-ok="${+!yes}">✖ غلط</button></div><span role="status"></span></div><p hidden>`)}));
+addEventListener("click",e=>{const b=e.target.closest(".ck");if(!b)return;const w=b.closest(".ckq"),ok=+b.dataset.ok;w.querySelectorAll(".ck").forEach(x=>x.classList.remove("good","bad"));b.classList.add(ok?"good":"bad");
+w.querySelector("span[role=status]").textContent=ok?"✅ إجابة صحيحة، أحسنت!":"❌ مش هي. اقرأ الفكرة تاني وجرّب."});
+let stp=0,card=0;
+const NP=[[["عايز طلابك يفهموا الدايرة الكهربية ومفيش أدوات كفاية. تعمل إيه؟","محاكاة يغيروا فيها ويستنتجوا","تحفظهم الرسمة","تأجل الدرس للسنة الجاية"],["النت فصل وإنت مشغل محاكاة. إيه الأحسن؟","تنقل للخطة البديلة المجهزة","تلغي الحصة","تستنى لحد ما يرجع"],["إمتى نقول إن الأداة الرقمية نفعت؟","لما تحقق هدف التعلم","لما الطلاب ينبهروا بشكلها","لما تكون أحدث أداة"],["عايز تعرف بسرعة مين فهم في آخر الحصة.","نموذج إلكتروني قصير","عرض بوربوينت تاني","تسأل أشطر طالب بس"]],[["الأداة كتبت معلومة علمية غريبة بثقة. تعمل إيه؟","أراجعها من مصدر موثوق","أقولها للطلاب علطول","أصدقها عشان شكلها مقنع"],["طلبت خطة درس وطلعت عامة جدًا.","أزود الصف والهدف والإمكانيات","أكرر نفس الأمر","أستخدمها زي ما هي"],["الأداة اقترحت تجربة بحمض مركز.","أراجع أمانها وأختار بديل آمن","أنفذها قدام الفصل","أخلي الطلاب يعملوها"],["إيه أفضل أمر من دول؟","اشرح الكثافة لأولى ثانوي بتجربة من البيت","اشرح الكثافة","قول كل حاجة عن العلوم"]],[["أول حاجة تحددها وإنت بتحضر درس؟","الطالب هيقدر يعمل إيه في الآخر","شكل العرض","عدد الصفحات"],["درس «المية» يبقى متكامل إزاي؟","نربط خواصها ودورها في الجسم والبيئة","ندرس الكيميا بس","نحفظ تعريفها"],["في طالب بيخلص بسرعة وطالب محتاج مساعدة.","أنوع المهمة والدعم","أديهم نفس الحاجة وخلاص","أسيب اللي محتاج مساعدة"],["أحسن بداية لحصة استقصائية؟","ظاهرة تخلي الطلاب يسألوا","إملاء التعريف","امتحان صعب"]],[["أغلب الفصل غلط في نفس السؤال. معناها إيه؟","المفهوم محتاج يتشرح بطريقة تانية","الطلاب كلهم مهملين","نشيله ونكمل عادي"],["عايز تعرف الطلاب عارفين إيه قبل الدرس.","تقويم تشخيصي","امتحان آخر السنة","واجب بعد الدرس"],["أنهي تعليق يساعد الطالب أكتر؟","استنتاجك صح، ضيف دليل من التجربة","برافو","ضعيف"],["عايز تقيس إن الطالب بيعرف يصمم تجربة.","مهمة أداء بمعايير واضحة","سؤال صح وغلط","سؤال تعريف"]],[["عايز تحلل درجات الفصل بأداة ذكاء اصطناعي.","أشيل الأسماء وأي بيانات تعرّف بالطالب","أرفع الكشف بالأسماء","أبعت صور الطلاب معاه"],["شاكك إن طالب نقل البحث من أداة ذكية.","أناقشه فيه قبل أي حكم","أديله صفر علطول","أطنش"],["مش كل الطلاب عندهم موبايل.","أوفر بديل يحقق نفس الهدف","أدي الدرجة للي عنده بس","ألغي كل الأنشطة"],["استخدمت أداة في عمل ورقة العمل.","أوضح ده وأراجع المحتوى","أقول إني كتبتها لوحدي","أوزعها من غير مراجعة"]]],NQ=[[["بتشرح انقسام الخلية ومش باين بالعين. تختار إيه؟","نموذج تفاعلي أو محاكاة","وصف شفهي بس","كتابة التعريف","فكر في اللي مش بيتشاف بالعين."],["لقيت فيديو حلو على النت. قبل ما تعرضه؟","أشوفه كله وأتأكد من دقته","أشوف عدد المشاهدات","أشغله وخلاص","المشاهدات مش دليل على الصحة."],["الطلاب قاسوا الحرارة كل دقيقة. يعرضوها إزاي؟","رسم بياني خطي","خريطة ذهنية","قايمة كلمات","المطلوب نشوف التغير مع الزمن."],["دور الطالب في المحاكاة المفيدة؟","يغير متغير ويلاحظ ويفسر","يتفرج ساكت","ينقل الشاشة","التعلم بييجي من التجريب."]],[["يعني إيه «هلوسة» الأداة؟","تألف معلومة شكلها حقيقي","تبقى بطيئة","ترفض ترد","راجع كارت «كيف تعمل الأداة»."],["الأداة ادتك مرجع علمي.","أتأكد إنه موجود وبيقول كده","أنقله علطول","أعتبره مضمون","المرجع نفسه ممكن يكون متألف."],["الشرح طلع أصعب من مستوى الطلاب.","أطلب تبسيطه وأحدد الصف","أمليه زي ما هو","أبطل أستخدم الأداة","الحوار مع الأداة بيحسن الرد."],["مين مسؤول عن صحة الورقة اللي هتتوزع؟","المعلم","الأداة","الطلاب","الأداة مساعد مش مرجع."]],[["إيه الهدف اللي ينفع يتقاس؟","يفسر ليه السفينة بتطفو","يفهم الطفو","يحب العلوم","ابحث عن فعل تقدر تلاحظه."],["دورة التعلم الخماسية بتبدأ بإيه؟","التهيئة وإثارة الاهتمام","التقويم","التوسع","الأول نشد انتباه الطالب."],["مشروع متكامل بجد؟","تصميم فلتر مية واختباره","نسخ موضوع من النت","حفظ رموز العناصر","مشكلة واقعية محتاجة أكتر من علم."],["وقت الحصة المفروض يتوزع إزاي؟","وقت كافي لشغل الطلاب","كله شرح","على حسب ما ييجي","الطالب لازم يشتغل بنفسه."]],[["اختبار «صادق» يعني؟","بيقيس اللي اتعمل عشانه","سهل","طويل","راجع كارت «اختبار جيد»."],["سؤالين سريعين في نص الحصة ده تقويم إيه؟","تكويني","ختامي","قبول","هدفه نعدل التدريس وإحنا شغالين."],["بعد ما تصحح، أهم خطوة؟","أستخدم النتايج في تعديل التدريس","أرصد الدرجة وخلاص","أرتب الطلاب","التقويم عشان نحسن التعلم."],["ليه نستخدم سلم تقدير (Rubric)؟","معايير واضحة وعادلة للأداء","نطول التصحيح","نلغي الملاحظات","الطالب يعرف المطلوب منه."]],[["تنشر صورة طلابك في التجربة على صفحة عامة؟","بعد إذن ولي الأمر","عادي في أي وقت","لو الصورة حلوة","دي خصوصية قاصرين."],["الأداة كل أمثلتها من بيئة أجنبية.","ده تحيز محتمل، أنوع الأمثلة","كده أحسن","ملهاش لازمة نراجع","فكر في طلابك وبيئتهم."],["طالب استخدم الأداة في واجبه. المطلوب منه؟","يقول استخدمها في إيه","يخبي","يمسح الأثر","الشفافية."],["مين ياخد القرار النهائي في درجة الطالب؟","المعلم","الأداة","زمايله","راجع كارت «العدالة»."]]];L.forEach((l,i)=>{l.pre=NP[i];l.q=NQ[i]});
+const W=[["أعرض فيديو الدايرة الكهربية والطلاب يتفرجوا.","الطلاب يغيروا عدد البطاريات في محاكاة ويسجلوا إضاءة اللمبة.","قبل المحاكاة: توقع. أثناءها: غيّر متغير واحد وسجل. بعدها: فسر الفرق بين توقعك والنتيجة."],["«اعمل درس عن الخلية».","«اعمل نشاط 15 دقيقة لأولى ثانوي عن النقل عبر الغشاء بخامات من المطبخ».","بعد الرد: «التجربة محتاجة أدوات مش عندنا، استخدم البطاطس والملح بس»، وبعدين راجع التفسير العلمي من الكتاب."],["الهدف: يفهم الطلاب تلوث المية.","الهدف: يصمم الطالب مرشح ويقارن صفاء المية قبل وبعد.","أحياء: الكائنات الدقيقة. كيمياء: الذوبان. فيزياء: الترشيح. علوم أرض: طبقات الرمل. وخلي بالك: المية المرشحة متتشربش."],["«مين فهم؟» والكل يقول فهمنا.","كل طالب يكتب تفسير في سطرين: ليه الكوباية الساقعة بتندّي من برة؟","صنف الإجابات: فاهم التكثف، أو فاكر المية طلعت من الكوباية. المجموعة التانية تعمل تجربة بمية ملونة."],["أرفع كشف الدرجات بالأسماء لأداة عامة.","أكتب «طالب 1، طالب 2» وأشيل أي بيانات مميزة.","قاعدة للفصل: استخدم الأداة للأفكار، وتحقق من المعلومة، واكتب استخدمتها في إيه."]],CL=["#1587c9","#8a5cd6","#e07a1f","#1f9d63","#d0466b"],IC=["💻","🤖","📐","📊","🛡️"];
+const M=[["عندك 40 طالب وموبايل واحد وشاشة عرض، وعايز تعمل محاكاة للكثافة.",["مجموعات تتوقع النتيجة، وممثل يجرب اللي اتوقعوه","ممتاز: كل الطلاب بيفكروا حتى لو الجهاز واحد."],["أشغلها وأشرح وهم يتفرجوا","الطلاب شافوا، بس محدش جرّب ولا توقع."],["ألغيها عشان الأجهزة قليلة","ضاعت فرصة، والعدد ينفع يتحل بالمجموعات."]],["الأداة ادتك ورقة عمل عن الجهاز الهضمي، وفيها معلومة شاكك فيها.",["أراجعها من الكتاب وأصلحها قبل الطباعة","صح: إنت المسؤول عن دقة اللي بيوصل للطلاب."],["أسأل الأداة: إنتي متأكدة؟","ممكن تأكد الغلط. لازم مصدر خارجي."],["أوزعها وأصلح لو حد لاحظ","الغلط ممكن يثبت في دماغ الطلاب."]],["مطلوب منك حصة عن الطاقة تربط أكتر من علم.",["أبدأ بسؤال: الأكل بيدينا طاقة منين؟ والطلاب يتتبعوها","ظاهرة واحدة ربطت الأحيا بالفيزيا والكيميا."],["ربع ساعة لكل علم منفصل","ده تجاور مش تكامل."],["أبدأ بتعريف الطاقة وأنواعها","بداية صح علميًا بس مبتثيرش تساؤل."]],["نص الفصل فاكر إن النبات بياخد غذاه جاهز من التربة.",["أعمل نشاط يواجه الفكرة دي وأرجع أقيس","التغذية الراجعة بقت تعديل فعلي للتدريس."],["أعيد نفس الشرح بصوت أعلى","نفس الطريقة غالبًا هتدي نفس النتيجة."],["أقولهم الإجابة الصح يحفظوها","ممكن يحفظوها والفكرة الغلط تفضل."]],["طالبة سلمت تقرير ممتاز وأسلوبه مختلف جدًا عنها.",["أناقشها فيه وأسألها استخدمت إيه","عدل وتعليم: تعرف مستواها من غير اتهام."],["أديها صفر","حكم من غير دليل."],["أدي الدرجة كاملة من غير كلام","ضاعت فرصة تعليم النزاهة."]]],G=[["أمر (Prompt)","الطلب اللي بتكتبه للأداة."],["هلوسة","معلومة متألفة شكلها مقنع."],["تقويم تشخيصي","قبل التعلم لمعرفة الخبرات السابقة."],["تقويم تكويني","أثناء التعلم لتحسينه."],["سلم تقدير","معايير ومستويات لتقييم الأداء."],["تمايز","تنويع الدعم حسب احتياج الطلاب."],["تحيز","ميل في المحتوى لفئة أو رأي على حساب غيره."]];
+const KEY="scip1";let S={u:null,pre:null,post:null,done:[],task:{},sv:null};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const T=[["المسار الأول: مبتدئ",[
+["ما الذكاء الاصطناعي التوليدي؟","برامج تنتج نصوصًا وصورًا من أنماط تعلمتها، وقد تخطئ بثقة.","اسأل أداة عن البناء الضوئي وقارن الرد بالكتاب."],
+["أول أمر لك","حدد الصف والموضوع والمطلوب وشكل الناتج.","اطلب شرح الكثافة للصف الأول الثانوي في خمس نقاط."],
+["الخصوصية أولًا","لا تدخل أسماء الطلاب أو درجاتهم أو صورهم.","أعد كتابة أمر فيه اسم طالب ليصبح بلا بيانات."]]],
+["المسار الثاني: متوسط",[
+["تحسين الرد","حاور الأداة: بسّط، وأضف مثالًا، وغيّر الشكل.","حسّن ردًا واحدًا بثلاثة طلبات متتالية."],
+["تخطيط درس متكامل","اذكر الأهداف والزمن والخامات والعلوم المطلوب ربطها.","خطط حصة عن الماء وعدّل ما لا يناسب فصلك."],
+["بناء أسئلة","اطلب مستويات مختلفة ونموذج إجابة.","ولّد خمسة أسئلة وصحح الغامض منها."]]],
+["المسار الثالث: متقدم",[
+["التمايز","اطلب النشاط نفسه بثلاثة مستويات دعم.","جهز ثلاث نسخ من ورقة عمل."],
+["تحليل الأخطاء","أدخل الأخطاء الشائعة دون أسماء واطلب خطة علاج.","حلل ثلاثة أخطاء في درس الطاقة."],
+["تقييم الأداة","اختبر الدقة والتحيز والخصوصية قبل اعتمادها.","قارن ردين من أداتين على السؤال نفسه."]]]];
+T.push(["فيديو تعليمي بـ Google Flow",[
+["قبل ما تبدأ","Google Flow أداة من جوجل بتعمل مقاطع فيديو قصيرة من وصف مكتوب. افتح flow.google من Chrome بحساب جوجل. لازم تكون 18 سنة أو أكتر، وفيه رصيد يومي مجاني محدود ممكن يتغير.","ادخل واعمل مشروع جديد، واعرف رصيدك."],
+["اكتب السيناريو","الفيديو التعليمي مش لقطة واحدة. قسم الدرس لمشاهد قصيرة (حوالي 8 ثواني)، ولكل مشهد فكرة واحدة.","اكتب 4 مشاهد لدورة المية: تبخر، تكثف، مطر، تجمع."],
+["اكتب وصف المشهد","اختار Video مش Image. وصف: مين أو إيه، بيعمل إيه، فين، شكل الرسم، وحركة الكاميرا.","مثال: رسوم تعليمية لقطرة مية بتتبخر من النيل تحت الشمس، والكاميرا بتطلع معاها لفوق."],
+["راجع وجمّع","اتأكد إن المشهد صح علميًا. نزّل المقاطع ورتبها في برنامج مونتاج، وسجل الشرح بصوتك واكتب العناوين بنفسك.","اعمل فيديو قصير من مشاهدك وراجعه مع زميل."],
+["استخدام مسؤول","متستخدمش صور طلاب أو أشخاص حقيقيين، ووضح إن الفيديو معمول بالذكاء الاصطناعي.","ضيف جملة الإفصاح في أول الفيديو أو آخره."]]]);
+let flash="",db,uid,timer,sync="";
+const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const fix=()=>{if(S.ver!=3){S.pre=S.post=null;S.ver=3}};fix();
+const save=()=>{local();clearTimeout(timer);if(db&&uid&&S.u)timer=setTimeout(()=>db.doc("teachers/"+uid).set(JSON.parse(JSON.stringify(S))).then(()=>sync="",()=>{sync="تعذر إرسال بياناتك للمشرف."}),800)};
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let view="home",lv=0,msg="";
+const go=(v,i)=>{window.speechSynthesis?.cancel();view=v;if(i!=null)lv=i;S.pos=S.pos||{};[stp,card]=S.pos[lv]||[0,0];msg="";draw();scrollTo(0,0)};
+const quiz=(qs,id)=>`<div class="qz">`+qs.map((q,i)=>`<fieldset class="box"><legend>${i+1}. ${q[0]}</legend>${[1,2,3].map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).map(k=>`<label class="o"><input type="radio" name="${id}${i}" value="${k}">${q[k]}</label>`).join("")}</fieldset>`).join("")+`<div class="qn"><button class="alt" onclick="move(this,-1)">السابق</button><b></b><button class="alt" onclick="move(this,1)">التالي</button></div><div class="bar"><i></i></div></div>`;
+const grade=(qs,id)=>{const r=qs.map((q,i)=>{const c=document.querySelector(`[name=${id}${i}]:checked`);return c?+(c.value==1):null});return r.includes(null)?null:r};
+const bars=a=>L.map((l,i)=>`<div>${l.n}: ${a[i]*25}%<div class="bar"><i style="width:${a[i]*25}%"></i></div></div>`).join("");
+const allDone=()=>S.done.length==5;
+const V={
+home:()=>`${S.u?next():""}<section class="lp-hero lp-v2"><div id="lab3d"></div><div class="lp-keys">${L.map((l,i)=>`<button data-i="${i}" aria-label="${l.n}">${i+1}</button>`).join("")}</div><p id="info" aria-live="polite">اضغط على رقم لتتعرف على الكفاية.</p><div class="lp-text"><h1>تعلّم أبسط،<br><em>وتدريس أقوى</em></h1><p>خمس كفايات رقمية لمعلمي العلوم المتكاملة.</p><div class="lp-cta"><button class="lp-go" onclick="go('${S.u?"board":"reg"}')">${S.u?"أكمل رحلتك":"ابدأ رحلتك"} ←</button></div></div></section>
+<p class="s-meta">5 كفايات <i>◆</i> 3 ساعات ونصف <i>◆</i> شهادة</p>
+<h2>هتتعلم إيه؟</h2><div class="s-list">${L.map((l,i)=>`<details><summary><span>${i+1}</span>${l.n}</summary><p>${l.d}</p></details>`).join("")}</div>
+<h2>هتمشي إزاي؟</h2><div class="s-steps">${[["📝","اختبار قبلي"],["📚","تعلّم وطبّق"],["🏆","اختبار وشهادة"]].map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join("")}</div>
+<details class="box"><summary>تفاصيل الوقت والتقييم</summary><p>التعريف والاختبار القبلي: 15 دقيقة.<br>كل كفاية 35 دقيقة: 15 شرح، 15 تطبيق، 5 تقييم.<br>الاختبار البعدي: 20 دقيقة.</p><p>نقيس الاستفادة بمقارنة الاختبارين القبلي والبعدي، وتقييم المهام، واستطلاع رأي المعلمين.</p></details>
+<button class="s-about alt" onclick="go('about')">عن المشروع</button>`,
+reg:()=>`<h2>أهداف المنصة</h2><ul class="box"><li>تنمية الكفايات الخمس في تدريس العلوم المتكاملة.</li><li>تطبيق ما تتعلمه في مهام من واقع فصلك.</li><li>قياس تقدمك قبل البرنامج وبعده.</li></ul><h2>تسجيل المعلم</h2><div class="box">الاسم<input id="n">المدرسة<input id="s">سنوات الخبرة<input id="y" type="number" min="0"><p class="mut">بياناتك محفوظة على هذا الجهاز فقط.</p><button onclick="reg()">سجّل وابدأ الاختبار القبلي</button></div>`,
+pre:()=>S.pre?`<h2>تشخيص مستواك</h2><div class="box">${bars(S.pre)}</div><p>ركّز أكثر على الكفايات الأقل نسبة.</p><button onclick="go('level',Math.min(S.done.length,4))">ابدأ التعلّم</button>`:`<h2>الاختبار القبلي</h2>${quiz(L.flatMap(l=>l.pre),"p")}<button onclick="test('pre')">سلّم الاختبار</button>`,
+board:()=>`<div class="me"><div class="ring" style="--p:${S.done.length*20}"><b>${S.done.length*20}%</b></div><div><h2>أهلًا ${esc(S.u.n)}</h2><small>${allDone()?"خلصت المستويات كلها 🎉":"كل مستوى بيقربك من الشهادة"}</small></div></div>${flash?`<p class="box" role="status">${flash}</p>`:""}<p>أنجزت ${S.done.length} من 5 مستويات</p>${allDone()?"":`<p><button onclick="go('level',${S.done.length})">تابع التعلّم: المستوى ${S.done.length+1}</button></p>`}
+<div class="badges">${[["🚀","بداية",S.pre],["🥉","أول مستوى",S.done.length>0],["🥈","3 مستويات",S.done.length>2],["🥇","5 مستويات",allDone()],["🎓","مشروع التخرج",(S.cap||"").length>=150],["🏆","البعدي",S.post]].map(([i,n,o])=>`<div class="${o?"got":""}"><span>${i}</span>${n}</div>`).join("")}</div>
+<ul class="path">${L.map((l,i)=>{const d=S.done.includes(i),o=i<=S.done.length;return`<li class="${d?"done":o?"open":""}"><em style="background:${CL[i]}">${IC[i]}</em><span>${d?"🏅 ":o?"":"🔒 "}${l.n}${S.pre&&S.pre[i]<3&&!d?'<br><small class="mut">يحتاج تركيزًا</small>':""}</span><button ${o?"":"disabled"} onclick="go('level',${i})">${d?"مراجعة":"ادخل"}</button></li>`}).join("")}</ul>
+<button ${allDone()?"":"disabled"} onclick="go('post')">${S.post?"نتيجتي والشهادة":"الاختبار البعدي"}</button><p><button style="background:none;color:var(--mut);text-decoration:underline" onclick="wipe(this)">ابدأ من جديد</button></p>`,
+level:()=>{const l=L[lv],t=S.task[lv]||{},n=LS[lv].length;return`<div class="lvl" style="background:${CL[lv]}"><span>${IC[lv]}</span><small>المستوى ${lv+1} من 5</small><h2>${l.n}</h2><p>${l.d}</p></div>
+<div class="tabs">${["تعلّم","أمثلة","طبّق","اختبر"].map((x,i)=>`<button onclick="step(${i})">${i+1}. ${x}</button>`).join("")}</div>
+<section class="st"><p class="mut">⏱ حوالي 15 دقيقة للشرح</p>${window.speechSynthesis?'<button class="alt" onclick="say2()">🔊 استمع للفكرة</button>':""}<p class="box intro">${EX[lv]}</p>${LS[lv].map(([h,x],i)=>`<div class="box cd" ${i!=card?"hidden":""}><small class="mut">فكرة ${i+1} من ${n}</small><h3>${h}</h3><p>${x}</p></div>`).join("")}<button class="alt" id="prv" onclick="turn(-1)">السابق</button> <button id="nxt" onclick="turn(1)">التالي</button></section>
+<section class="st" hidden><h3>قارن</h3><div class="box no"><b>بدل ما</b><br>${W[lv][0]}</div><details class="box yes"><summary><b>فكّر: إزاي تحسّنها؟ وبعدين اضغط هنا</b></summary>${W[lv][1]}</details><h3>تطبيق محلول</h3><div class="box">${W[lv][2]}</div><h3>من حصة العلوم المتكاملة</h3>${l.e.map(x=>`<div class="box">${x}</div>`).join("")}<h3>لو إنت مكانه، هتعمل إيه؟</h3><p class="box">${M[lv][0]}</p>${[[2,0,1],[1,2,0]][lv%2].map(k=>`<button class="tile one" onclick="pick(this,${k})">${M[lv][k+1][0]}</button>`).join("")}<p class="box" id="why" role="status" hidden></p><button onclick="step(2)">انتقل إلى التطبيق</button></section>
+<section class="st" hidden><h3>مهمتك</h3><p class="mut">⏱ حوالي 15 دقيقة</p><p>${l.t}</p><textarea id="tx" rows="6" placeholder="اكتب مهمتك هنا، وتُحفظ تلقائيًا">${esc(t.x)}</textarea><label class="o"><input type="checkbox" id="c"> راجعت مهمتي: مرتبطة بالعلوم المتكاملة، وهدفها واضح، وقابلة للتنفيذ.</label> <button onclick="step(3)">انتقل إلى الاختبار</button></section>
+<section class="st" hidden><p class="mut">⏱ حوالي 5 دقائق. أسئلة عما تعلمته. يُسمح بخطأ واحد.</p><p role="status"></p>${quiz(l.q,"q")}<button onclick="pass()">سلّم المهمة والاختبار</button></section>`},
+post:()=>S.post?`<h2>نتيجتك</h2><div class="box"><b>القبلي</b>${bars(S.pre)}</div><div class="box"><b>البعدي</b>${bars(S.post)}</div><p>التحسن: ${(S.post.reduce((a,b)=>a+b,0)-S.pre.reduce((a,b)=>a+b,0))*5} نقطة مئوية</p>
+${S.post.reduce((a,b)=>a+b,0)>=12?`<div class="box" style="text-align:center;border:3px double var(--sun)"><h3>🏅 شهادة إتمام</h3><p>أتم المعلم <b>${esc(S.u.n)}</b> المستويات الخمسة في برنامج تنمية الممارسات التدريسية لمعلمي العلوم المتكاملة.</p></div>`:`<div class="box"><b>الشهادة محتاجة 60% على الأقل في الاختبار البعدي.</b><p>راجع المستويات وجرّب تاني.</p><button onclick="S.post=null;save();draw();scrollTo(0,0)">أعد الاختبار البعدي</button></div>`}${S.miss?.length?`<h3>راجع اللي فاتك</h3>${S.miss.map(i=>{const q=L.flatMap(l=>l.pre)[i];return`<details class="box"><summary>${q[0]}</summary><p>✅ ${q[1]}</p></details>`}).join("")}`:""}<h3>رأيك في المنصة</h3>${S.sv?"<p>شكرًا، تم حفظ رأيك.</p>":`${SV.map((q,i)=>`<label>${q}<select id="s${i}"><option value="">اختر</option><option>أوافق</option><option>محايد</option><option>لا أوافق</option></select></label>`).join("")}<textarea id="cm" placeholder="ملاحظاتك"></textarea><p id="sw" role="alert"></p><button onclick="survey()">احفظ رأيي</button>`}`:`<h2>الاختبار البعدي</h2>${quiz(L.flatMap(l=>l.pre),"z")}<button onclick="test('post')">سلّم الاختبار</button>`,
+more:()=>`<h2>أدواتي</h2>${[["tool","✨","المساعد الذكي","جهّز أمرًا لدرسك"],["res","📚","بنك الموارد","استراتيجيات وأنشطة"],["eth","🛡️","الاستخدام المسؤول","قواعد قبل أي استخدام"],["file","🗂️","ملف إنجازي","مهامك وخطتك للتطبيق"],["dic","📖","قاموس المصطلحات","معاني سريعة"],["cap","🎓","مشروع التخرج","وحدة متكاملة تجمع الكفايات الخمس"],["follow","🔁","المتابعة بعد التدريب","ماذا حدث عند التطبيق؟"],["about","ℹ️","عن المشروع","المشكلة والأهداف والقياس"],["help","❓","مساعدة","طريقة الاستخدام وحفظ تقدمك"]].map(([v,i,n,d])=>`<button class="tile" onclick="go('${v}')"><span>${i}</span><b>${n}</b><small>${d}</small></button>`).join("")}`,
+dic:()=>`<h2>قاموس المصطلحات</h2>${G.map(([a,b])=>`<div class="box"><b>${a}</b><br>${b}</div>`).join("")}`,
+file:()=>`<h2>ملف إنجازي</h2>${L.map((l,i)=>`<div class="box"><b>${IC[i]} ${l.n}</b><p style="white-space:pre-wrap">${esc(S.task[i]?.x)||"لسه مكتبتش المهمة."}</p></div>`).join("")}<h3>خطتي للتطبيق الأسبوع الجاي</h3><textarea id="plan" rows="4" placeholder="هطبق إيه؟ مع أنهي فصل؟ وهعرف إنه نجح إزاي؟">${esc(S.plan)}</textarea>`,
+about:()=>`<h2>عن المشروع</h2>${[["المشكلة","يحتاج معلمو العلوم المتكاملة إلى تدريب تطبيقي يربط الأدوات الرقمية والذكاء الاصطناعي بممارساتهم داخل الفصل."],["الهدف","تنمية الممارسات التدريسية من خلال خمس كفايات."],["الفئة المستهدفة","معلمو العلوم المتكاملة."],["أسلوب التدريب","تعلّم ذاتي متدرج: شرح، ثم أمثلة ومواقف، ثم مهمة، ثم اختبار."],["أدوات القياس","اختبار قبلي وبعدي، ومهام المستويات، واستطلاع الرأي، ومتابعة التطبيق."],["الجهة","فريق دعم بوصلة"],["الزمن","3 ساعات و30 دقيقة للبرنامج الأساسي. مشروع التخرج والمتابعة إضافيان."]].map(([a,b])=>`<div class="box"><b>${a}</b><br>${b}</div>`).join("")}`,
+cap:()=>`<h2>مشروع التخرج</h2><p>صمم وحدة قصيرة متكاملة من حصتين. اكتب تحت كل عنوان من الخمسة.</p><ol class="box"><li>الأداة الرقمية ودور الطالب.</li><li>أمر الذكاء الاصطناعي وما راجعته.</li><li>الأهداف والأنشطة والعلوم المرتبطة.</li><li>التقويم وكيف ستستخدم نتائجه.</li><li>قواعد الاستخدام المسؤول.</li></ol><textarea id="capx" rows="10" placeholder="اكتب مشروعك هنا (150 حرفًا على الأقل)، ويُحفظ تلقائيًا">${esc(S.cap)}</textarea>`,
+follow:()=>`<h2>المتابعة بعد التدريب</h2><p>ارجع هنا بعد أسبوعين من تطبيق خطتك.</p>${[["did","ماذا طبقت؟"],["res","ماذا لاحظت على الطلاب؟"],["next","ماذا ستغير المرة القادمة؟"]].map(([k,q])=>`<label>${q}<textarea class="fw" data-k="${k}" rows="3">${esc(S.fw?.[k])}</textarea></label>`).join("")}<p class="mut">تُحفظ إجاباتك تلقائيًا.</p>`,
+help:()=>`<h2>مساعدة</h2>${[["إزاي أبدأ؟","سجّل، وحل الاختبار القبلي، وبعدين افتح المستوى الأول من «رحلتي»."],["ليه المستوى مقفول؟","لازم تجتاز المستوى اللي قبله: مهمة 40 حرفًا على الأقل، وغلطة واحدة بالكتير في الأسئلة."],["تقدمي بيتحفظ فين؟","على الجهاز والمتصفح ده."]].map(([a,b])=>`<details class="box"><summary><b>${a}</b></summary><p>${b}</p></details>`).join("")}`,
+tool:()=>`<h2>مساعد المعلم الذكي</h2><div class="box"><h3 style="margin-top:0">🔑 رمز Gemini الخاص بيك</h3><ol><li>افتح <a style="color:var(--pri)" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">صفحة إنشاء الرموز في Google AI Studio</a> وسجّل بحساب جوجل (18 سنة أو أكتر).</li><li>اضغط Create API key.</li><li>انسخ الرمز، والصقه هنا واضغط احفظ.</li></ol><input id="gk" type="password" dir="ltr" autocomplete="off" aria-label="رمز Gemini" placeholder="الصق الرمز هنا"><button onclick="gkSave()">احفظ الرمز</button> <button class="alt" onclick="gkDel()">امسح الرمز</button><p role="status" id="gks">${pref("gk")?"✅ في رمز محفوظ على الجهاز ده.":"لسه مفيش رمز محفوظ."}</p><small class="mut">الرمز بيتحفظ على المتصفح ده بس. متشاركوش مع حد، ولو الجهاز مشترك امسحه بعد ما تخلص. ومتكتبش بيانات طلاب، لأن جوجل ممكن تستخدم المكتوب في الخطة المجانية لتحسين خدماتها.</small></div><p>جهّز أمرًا دقيقًا وانسخه في أداة الذكاء الاصطناعي التي تستخدمها.</p>موضوع الدرس<input id="tp">الصف<input id="gr">المطلوب<select id="w"><option>خطة درس متكاملة</option><option>نشاطًا عمليًا آمنًا</option><option>أسئلة تقويم متدرجة</option></select><button onclick="mk()">كوّن الأمر</button><textarea id="out" rows="6"></textarea><button id="gen" onclick="ask()">ولّد الرد بـ Gemini</button><div class="box" id="ans" style="white-space:pre-wrap" role="status">سيظهر الرد هنا. راجعه قبل استخدامه.</div>`,
+learn:()=>`<h2>مسارات تعلّم الذكاء الاصطناعي</h2><p>أنجزت ${(S.learn||[]).length} من ${T.flatMap(t=>t[1]).length} دروس</p>${T.map(([n,ls],i)=>`<h3>${n}</h3>${ls.map(([h,x,p],j)=>{const k=i+"-"+j,d=(S.learn||[]).includes(k);return`<details class="box"><summary><b>${d?"✅ ":""}${h}</b></summary><p>${x}</p><p><b>جرّب:</b> ${p}</p><button ${d?"disabled":""} onclick="S.learn=[...(S.learn||[]),'${k}'];save();draw()">${d?"تم":"نفذت التدريب"}</button></details>`}).join("")}`).join("")}
+<h3>دورات ومراجع (بالإنجليزية)</h3><ul>${[
+["AI 101 للمعلمين من Code.org، مجانية","https://code.org/ai101"],
+["إطار اليونسكو لكفايات المعلمين في الذكاء الاصطناعي","https://www.uoc.edu/en/blogs/unesco-chair/read-now-unesco-ai-competency-framework-for-teachers"],
+["دورة المعلم الكفء في الذكاء الاصطناعي، الأكاديمية الأوروبية","https://academy.europa.eu/courses/becoming-an-artificial-intelligent-competent-teacher"],
+["مساعدة Google Flow الرسمية","https://support.google.com/flow/answer/16353333?hl=en"],
+["Teaching with AI على Coursera، الشهادة مدفوعة","https://www.coursera.org/learn/teaching-with-ai-tools"]].map(([a,u])=>`<li><a style="color:var(--pri)" href="${u}" target="_blank" rel="noopener">${a}</a></li>`).join("")}</ul>`,
+sup:()=>`<h2>متابعة المعلمين</h2><p class="mut">النتائج تظهر لصاحب المنصة والمحررين.</p><button onclick="load()">اعرض النتائج</button><div id="list"></div>`,
+res:()=>`<h2>بنك الموارد</h2><div class="box"><b>استراتيجيات</b><br>الاستقصاء، والتعلم القائم على المشروعات، ودورة التعلم الخماسية.</div><div class="box"><b>أنشطة</b><br>تتبع مسار الطاقة من الشمس إلى الغذاء.<br>تصميم مرشح مياه بسيط واختباره.<br>قياس معدل النبض قبل المجهود وبعده.</div><div class="box"><b>أدوات</b><br>PhET للمحاكاة، وGoogle Sheets للبيانات، وGoogle Forms للتقويم.</div><h3>خطط دروس جاهزة</h3><details class="box"><summary><b>الكثافة: ليه حاجات بتطفو؟</b></summary><p><b>الهدف:</b> يفسر الطالب الطفو بمقارنة كثافة الجسم بكثافة السائل.</p><p><b>النشاط:</b> توقع: أنهي أجسام هتطفو؟ ثم تجربة بكوباية مية وملح وبيضة، ثم تفسير.</p><p><b>التقويم:</b> سؤال خروج: ليه البيضة طفت لما زودنا الملح؟</p></details><details class="box"><summary><b>تأثير الدفيئة</b></summary><p><b>الهدف:</b> يفسر الطالب دور غازات الدفيئة في تدفئة الأرض.</p><p><b>النشاط:</b> توقع أثر زيادة الغازات، ثم شغّل المحاكاة وسجل الحرارة ومثّلها بيانيًا.</p><p><b>التقويم:</b> سؤال خروج: إيه علاقة حرق الوقود بحرارة الأرض؟</p></details><details class="box"><summary><b>تنقية المية</b></summary><p><b>الهدف:</b> يصمم الطالب مرشح ويقارن صفاء المية قبل وبعد.</p><p><b>النشاط:</b> زجاجة مقصوصة وقطن ورمل وزلط. المية الناتجة متتشربش.</p><p><b>التقويم:</b> تقييم: التصميم، ودقة الملاحظة، وتفسير دور كل طبقة.</p></details><h3>ورقة عمل للاستقصاء</h3><div class="box"><ol><li>سؤال التجربة:</li><li>توقعي قبل ما أبدأ:</li><li>المتغير اللي هغيره:</li><li>اللي هقيسه:</li><li>ملاحظاتي ونتايجي:</li><li>تفسيري، وهل توقعي كان صح؟</li></ol></div><h3>محاكاة PhET</h3><ul class="box"><li><a style="color:var(--pri)" href="https://phet.colorado.edu/en/simulations/density" target="_blank" rel="noopener">الكثافة</a></li><li><a style="color:var(--pri)" href="https://phet.colorado.edu/en/simulations/greenhouse-effect" target="_blank" rel="noopener">تأثير الدفيئة</a></li><li><a style="color:var(--pri)" href="https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc" target="_blank" rel="noopener">دوائر التيار المستمر</a></li><li><a style="color:var(--pri)" href="https://phet.colorado.edu/en/simulations/energy-forms-and-changes" target="_blank" rel="noopener">أشكال الطاقة وتحولاتها</a></li><li><a style="color:var(--pri)" href="https://phet.colorado.edu/en/simulations/natural-selection" target="_blank" rel="noopener">الانتخاب الطبيعي</a></li></ul>`,
+eth:()=>`<h2>الاستخدام المسؤول للذكاء الاصطناعي</h2><ul>${["احمِ خصوصية الطلاب ولا تشارك بياناتهم.","تحقق من صحة المعلومات قبل استخدامها.","انتبه للتحيز في المحتوى.","أفصح عن استخدامك للأداة.","القرار التربوي للمعلم."].map(x=>`<li>${x}</li>`).join("")}</ul>`};
+function draw(){const cur=["pre","level","post","reg"].includes(view)?"board":["tool","res","eth","file","dic","cap","follow","about","help"].includes(view)?"more":view;
+$("nav").innerHTML=[["home","<svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10'/></svg>","الرئيسية"],["board","<svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='m15.5 8.500-2 5-5 2 2-5z'/></svg>","رحلتي"],["learn","<svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6'/></svg>","تعلّم AI"],["more","<svg class='ico' viewBox='0 0 24 24' aria-hidden='true'><path d='M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z'/></svg>","أدواتي"]].map(([v,i,n])=>`<button class="${cur==v?"on":""}" onclick="go('${v}')"><span>${i}</span>${n}</button>`).join("");
+let v=view;if(!S.u&&["pre","board","level","post"].includes(v))v="reg";else if(!S.pre&&["board","level","post"].includes(v))v="pre";$("m").innerHTML=V[v]()+(sync?`<p role="alert">${sync}</p>`:"");if(v=="level")step(stp);pages();document.documentElement.style.setProperty("--hh",document.querySelector("header").offsetHeight+"px")}
+function reg(){const n=$("n").value.trim();if(!n){$("n").placeholder="اكتب اسمك أولًا";$("n").focus();return}S.u={n,s:$("s").value,y:$("y").value};save();go("pre")}
+function test(k){const r=grade(L.flatMap(l=>l.pre),k=="pre"?"p":"z");if(!r){const z=document.querySelector(".qz");show(z,[...z.querySelectorAll("fieldset")].findIndex(f=>!f.querySelector(":checked")));let e=$("er")||$("m").appendChild(Object.assign(document.createElement("p"),{id:"er"}));e.textContent="أجب عن كل الأسئلة أولًا.";return}if(k=="post")S.miss=r.map((v,i)=>v?-1:i).filter(i=>i>=0);S[k]=L.map((_,i)=>r.slice(4*i,4*i+4).reduce((a,b)=>a+b));save();draw();scrollTo(0,0)}
+function pass(){const x=$("tx").value.trim(),r=grade(L[lv].q,"q");S.task[lv]={x};save();
+const say=t=>{document.querySelector("[role=status]").innerHTML="<b>"+t+"</b>"};
+if(x.length<40)return step(2),alertIn("اكتب مهمتك أولًا (40 حرفًا على الأقل).");if(!$("c").checked)return step(2),alertIn("راجع مهمتك وضع علامة المراجعة.");if(!r)return say("أجب عن كل الأسئلة.");
+document.querySelectorAll(".st")[3].querySelectorAll("fieldset").forEach((e,i)=>{e.style.borderColor=r[i]?"":"#d0466b";e.querySelector(".hint")?.remove();if(!r[i])e.insertAdjacentHTML("beforeend",`<p class="hint mut">تلميح: ${L[lv].q[i][4]}</p>`)});
+if(r.filter(x=>!x).length>1){const z=document.querySelector(".st:not([hidden]) .qz");z.querySelectorAll("fieldset").forEach(e=>e.hidden=false);z.querySelector(".qn").hidden=true;z.querySelector(".bar").hidden=true;
+say(`إجابات صحيحة: ${r.filter(x=>x).length} من ${r.length}. راجع التلميحات تحت الأسئلة الحمراء.<br><button class="alt" onclick="retry(0)">راجع الدرس</button> <button onclick="retry(3)">أعد الاختبار</button>`);document.querySelector("[role=status]").scrollIntoView({block:"center"});return}
+if(!S.done.includes(lv))S.done.push(lv);flash="🎉 اجتزت المستوى "+(lv+1)+(S.done.length==5?". أنت جاهز للاختبار البعدي.":". فُتح المستوى التالي.");save();go("board");flash=""}
+function mk(){$("out").value=`أنت خبير في تدريس العلوم المتكاملة. أعدّ ${$("w").value} عن «${$("tp").value}» لطلاب ${$("gr").value}. اربط بين الفيزياء والكيمياء والأحياء وعلوم الأرض، وحدد الأهداف والزمن وطريقة التقويم.`;$("out").select();try{navigator.clipboard.writeText($("out").value).catch(()=>{})}catch(e){}}
+let ang=0,pts=[],drag=null,moved=0;const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function atom(){const c=$("atom");if(c){const g=c.getContext("2d"),col="#6fa8c4";if(!calm&&drag==null)ang+=.008;g.clearRect(0,0,640,480);
+const P=(t,i)=>{const tilt=i*Math.PI/5,x=Math.cos(t)*180,y=Math.sin(t)*60,X=x*Math.cos(tilt)-y*Math.sin(tilt),Y=x*Math.sin(tilt)+y*Math.cos(tilt),z=Math.sin(t)*140,Xr=X*Math.cos(ang/2)+z*Math.sin(ang/2),Z=z*Math.cos(ang/2)-X*Math.sin(ang/2),k=700/(700-Z);return[320+Xr*k,240+Y*k,k]};
+const ball=(x,y,R,a,b)=>{const q=g.createRadialGradient(x-R/3,y-R/3,2,x,y,R);q.addColorStop(0,a);q.addColorStop(1,b);g.fillStyle=q;g.beginPath();g.arc(x,y,R,0,7);g.fill()};
+g.strokeStyle=col;g.lineWidth=2;for(let i=0;i<5;i++){g.beginPath();for(let t=0;t<=6.4;t+=.1){const[x,y]=P(t,i);g.lineTo(x,y)}g.stroke()}
+pts=L.map((_,i)=>[...P(ang*2+i*1.26,i),i]);const all=[...pts,[320,240,1,-1]].sort((a,b)=>a[2]-b[2]);g.textAlign="center";g.textBaseline="middle";g.font="bold 26px sans-serif";
+for(const[x,y,k,i]of all){if(i<0){ball(x,y,62,"#ffe58a","#d98e00");g.fillStyle="#10263a";g.fillText("علوم",x,y)}else{ball(x,y,28*k,"#5fe0d6","#075259");g.fillStyle="#fff";g.fillText(i+1,x,y)}}}
+requestAnimationFrame(atom)}
+addEventListener("pointerdown",e=>{if(e.target.id=="atom"){drag=e.clientX;moved=0}});
+addEventListener("pointermove",e=>{if(drag!=null){ang+=(e.clientX-drag)/80;moved+=Math.abs(e.clientX-drag);drag=e.clientX}});
+addEventListener("pointercancel",()=>drag=null);
+addEventListener("pointerup",e=>{drag=null;if(e.target.id!="atom"||moved>8)return;const b=e.target.getBoundingClientRect(),x=(e.clientX-b.left)*640/b.width,y=(e.clientY-b.top)*480/b.height,h=pts.find(p=>Math.hypot(p[0]-x,p[1]-y)<45);if(h)$("info").textContent=L[h[3]].n+": "+L[h[3]].d});
+function wipe(b){if(!b.dataset.ok){b.dataset.ok=1;b.textContent="اضغط مرة أخرى لمسح اسمك ونتائجك ومهامك";return}clearTimeout(timer);if(db&&uid)db.doc("teachers/"+uid).delete().catch(()=>{});S={u:null,pre:null,post:null,done:[],task:{},sv:null,ver:3};local();go("home")}
+addEventListener("input",e=>{if(e.target.id=="tx"){S.task[lv]={x:e.target.value};save()}});
+function step(i){window.speechSynthesis?.cancel();stp=i;document.querySelectorAll(".st").forEach((e,k)=>e.hidden=k!=i);document.querySelectorAll(".tabs button").forEach((e,k)=>e.className=k==i?"":"alt");(S.pos=S.pos||{})[lv]=[i,card];local();cardUI();scrollTo(0,0)}
+function cardUI(){const c=document.querySelectorAll(".cd");if(!c.length)return;document.querySelector(".intro").hidden=card>0;$("prv").disabled=card==0;$("nxt").textContent=card==c.length-1?"شوف الأمثلة":"الفكرة التالية"}
+function turn(d){window.speechSynthesis?.cancel();const c=document.querySelectorAll(".cd");if(d>0&&card==c.length-1)return step(1);card=Math.max(0,card+d);c.forEach((e,k)=>e.hidden=k!=card);cardUI();S.pos[lv]=[stp,card];local()}
+function alertIn(t){let e=$("warn");if(!e){e=document.createElement("p");e.id="warn";e.setAttribute("role","alert");$("tx").before(e)}e.textContent=t}
+const SV=["المنصة سهلة الاستخدام.","المحتوى مرتبط بتدريسي.","المهام العملية مفيدة.","سأطبق ما تعلمته في فصلي."];
+function survey(){const a=SV.map((q,i)=>$("s"+i).value);if(a.includes("")){$("sw").textContent="اختر إجابة لكل عبارة.";return}S.sv=[...SV.map((q,i)=>q+" "+a[i]+" |"),$("cm").value];save();draw()}
+function show(z,n){const f=z.querySelectorAll("fieldset");n=Math.max(0,Math.min(f.length-1,n));z.dataset.n=n;f.forEach((e,k)=>e.hidden=k!=n);z.querySelector(".qn b").textContent=`سؤال ${n+1} من ${f.length}`;z.querySelector(".bar i").style.width=(n+1)*100/f.length+"%"}
+const move=(b,d)=>{const z=b.closest(".qz");show(z,+z.dataset.n+d)},pages=()=>document.querySelectorAll(".qz").forEach(z=>show(z,0));
+addEventListener("change",e=>{const z=e.target.closest(".qz");if(z&&e.target.type=="radio"){const n=+z.dataset.n;setTimeout(()=>{if(+z.dataset.n==n)show(z,n+1)},350)}});
+addEventListener("keydown",e=>{if(e.key=="Enter"&&["n","s","y"].includes(e.target.id))reg()});
+function retry(k){const z=document.querySelectorAll(".st")[3];z.querySelectorAll("input").forEach(e=>e.checked=false);z.querySelectorAll("fieldset").forEach(e=>e.style.borderColor="");z.querySelectorAll(".hint").forEach(e=>e.remove());z.querySelector("[role=status]").textContent="";z.querySelector(".qn").hidden=false;z.querySelector(".bar").hidden=false;show(z.querySelector(".qz"),0);if(k==0)card=0,document.querySelectorAll(".cd").forEach((e,i)=>e.hidden=i>0);step(k)}
+function pick(b,k){document.querySelectorAll(".one").forEach(e=>e.classList.remove("sel"));b.classList.add("sel");const w=$("why");w.hidden=false;w.textContent=(k==0?"✅ أقوى اختيار. ":"🤔 فكّر تاني. ")+M[lv][k+1][1]}
+addEventListener("input",e=>{if(e.target.id=="plan"){S.plan=e.target.value;save()}});
+addEventListener("input",e=>{const t=e.target;if(t.id=="capx"){S.cap=t.value;save()}if(t.classList.contains("fw")){(S.fw=S.fw||{})[t.dataset.k]=t.value;save()}});
+function say2(){const c=document.querySelector(".cd:not([hidden])"),u=new SpeechSynthesisUtterance(c.querySelector("h3").textContent+". "+c.querySelector("p").textContent);u.lang="ar-EG";speechSynthesis.cancel();speechSynthesis.speak(u)}
+function next(){const n=S.done.length,[t,v,i]=!S.pre?["حل الاختبار القبلي","pre"]:n<5?["المستوى "+(n+1)+": "+L[n].n,"level",n]:!S.post?["الاختبار البعدي","post"]:!S.fw?["سجّل متابعة التطبيق","follow"]:["راجع ملف إنجازك","file"];return`<button class="tile" onclick="go('${v}'${i!=null?","+i:""})"><span>👉</span><b>خطوتك الجاية</b><small>${t}</small></button>`}
+const root=document.documentElement,pref=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
+let fz=+pref("fz")||0;const applyFont=()=>root.style.fontSize=[100,115,130][fz]+"%";applyFont();if(pref("th"))root.dataset.theme=pref("th");
+function font(){fz=(fz+1)%3;pref("fz",fz);applyFont()}
+function theme(){const d=root.dataset.theme?root.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=d?"light":"dark";pref("th",root.dataset.theme)}
+function gkSave(){const k=$("gk").value.trim();if(!k){$("gks").textContent="الصق الرمز الأول.";return}pref("gk",k);$("gk").value="";$("gks").textContent=pref("gk")===k?"✅ الرمز اتحفظ.":"المتصفح مانع الحفظ."}
+function gkDel(){try{localStorage.removeItem("gk")}catch(e){}$("gk").value="";$("gks").textContent="الرمز اتمسح."}
+async function ask(){const a=$("ans"),b=$("gen"),p=$("out").value.trim(),k=$("gk").value.trim()||pref("gk");if(!k){a.textContent="ضيف رمز Gemini الأول.";return}if(!p){a.textContent="كوّن الأمر أو اكتبه أولًا.";return}b.disabled=true;a.textContent="جارٍ التوليد...";
+try{let r;for(const m of["gemini-3.8-flash","gemini-flash-latest"]){r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`,{method:"POST",headers:{"Content-Type":"application/json","x-goog-api-key":k},body:JSON.stringify({contents:[{parts:[{text:"أجب بالعربية لمعلم علوم متكاملة:\n"+p}]}]})});if(r.status!=404)break}
+const d=await r.json().catch(()=>({}));if(!r.ok){a.textContent=r.status==429?"وصلت للحد المسموح دلوقتي. جرّب بعد شوية.":[400,401,403].includes(r.status)?"الرمز مش مقبول أو الطلب مرفوض. اتأكد من الرمز. "+(d.error?.message||""):"تعذر التوليد ("+r.status+"). جرّب تاني.";return}
+a.textContent=(d.candidates?.[0]?.content?.parts||[]).filter(x=>!x.thought).map(x=>x.text||"").join("")||"مفيش رد. جرّب تعدّل الأمر."}catch(e){a.textContent="مفيش اتصال بخدمة Gemini. اتأكد من الإنترنت."}finally{b.disabled=false}}
+async function load(){const b=$("list");if(!db){b.textContent="قاعدة البيانات غير متاحة. سجّل الدخول وحاول مرة أخرى.";return}b.textContent="جارٍ التحميل...";try{const q=await db.collection("teachers").get(),sum=a=>a?a.reduce((x,y)=>x+y,0)*5+"%":"لم يؤدَّ";
+const D=q.docs.map(d=>d.data()),B=D.filter(t=>t.pre&&t.post),avg=k=>Math.round(B.reduce((n,t)=>n+t[k].reduce((x,y)=>x+y,0)*5,0)/B.length);
+b.innerHTML=(D.length?`<div class="box">المسجلون: ${D.length}<br>أتموا البعدي: ${B.length}${B.length?`<br>متوسط القبلي: ${avg("pre")}%<br>متوسط البعدي: ${avg("post")}%`:""}</div>`:"")+q.docs.map(d=>{const t=d.data();return`<details class="box"><summary><b>${esc(t.u?.n)}</b> (${esc(t.u?.s)})</summary>قبلي: ${esc(sum(t.pre))}<br>بعدي: ${esc(sum(t.post))}<br>المستويات: ${esc(t.done?.length)}${Object.entries(t.task||{}).map(([i,k])=>`<p style="white-space:pre-wrap"><b>${esc(L[i]?.n)}</b>\n${esc(k.x)}</p>`).join("")}<p>الرأي: ${esc((t.sv||[]).join(" "))}</p></details>`}).join("")||"لا توجد نتائج متاحة لك."}catch(e){b.textContent="لا يمكن عرض النتائج بهذا الحساب."}}
+draw();atom();
+
+</script>
+<div id="fxbar" aria-hidden="true"></div>
+<script>
+(()=>{
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches,m=document.getElementById("m"),bar=document.getElementById("fxbar");
+addEventListener("scroll",()=>{const h=document.documentElement;bar.style.transform=`scaleX(${scrollY/(h.scrollHeight-h.clientHeight||1)})`},{passive:true});
+if(still||!m.animate||!window.IntersectionObserver)return;
+const ease="cubic-bezier(.2,.8,.2,1)";
+function count(el){const t=el.textContent.trim(),x=t.match(/^(\d+)(%?)$/);if(!x)return;let s;
+ const f=now=>{s??=now;const p=Math.min(1,(now-s)/900);el.textContent=Math.round(x[1]*(1-(1-p)**3))+x[2];if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const io=new IntersectionObserver(es=>{let d=0;es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
+ const a=el.fxa;if(a){a.effect.updateTiming({delay:d});a.play();d+=70}
+ el.querySelectorAll(":scope>b").forEach(count);
+ el.querySelectorAll(".bar i").forEach(i=>i.animate([{width:"0%"},{width:i.style.width}],{duration:1000,easing:ease}))})});
+let last,done;
+function run(){
+ const key=typeof view!="undefined"?view+(typeof lv!="undefined"?lv:""):m.firstElementChild?.className;
+ const n=typeof S!="undefined"&&S.done?S.done.length:0;
+ if(done!==undefined&&n>done)party();done=n;
+ if(key===last)return;last=key;io.disconnect();
+ m.querySelectorAll(":scope>:not(.tabs,.st,.qz),.grid>div,.stats>div,.badges>div,.path>li,.steps>li").forEach(el=>{
+  if(el.matches(".grid,.stats,.badges,.path,.steps"))return;
+  el.fxa=el.animate([{opacity:0,translate:"0 28px",scale:".96"},{}],{duration:550,easing:ease,fill:"backwards"});el.fxa.pause();io.observe(el)});
+ m.querySelectorAll(".ring").forEach(r=>{const p=parseFloat(r.style.getPropertyValue("--p"))||0;let s;
+  const f=now=>{s??=now;const k=Math.min(1,(now-s)/1200);r.style.setProperty("--p",p*k);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+function party(){const c=["#f2b705","#4cc3bd","#1587c9","#8a5cd6","#d0466b","#1f9d63"];
+ for(let i=0;i<70;i++){const e=document.createElement("i");e.className="fxc";e.style.cssText=`left:${Math.random()*100}vw;background:${c[i%6]}`;document.body.append(e);
+  e.animate([{transform:"none"},{transform:`translate(${Math.random()*160-80}px,105vh) rotate(${Math.random()*900}deg)`}],{duration:1800+Math.random()*1400,delay:Math.random()*400,easing:"ease-in",fill:"backwards"}).onfinish=()=>e.remove()}}
+new MutationObserver(run).observe(m,{childList:true});run();
+addEventListener("pointerdown",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.createElement("span");
+ s.className="fxr";s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.append(s);setTimeout(()=>s.remove(),600)});
+})();
+</script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const m=document.getElementById("m"),calmer=matchMedia("(prefers-reduced-motion:reduce)").matches,COL=[0x39b6ff,0xa77bff,0xff9d3c,0x37e08f,0xff5c86];
+let R,scene,cam,atomG,nuc,E=[],t=0,drag=null,moved=0,failed=false;
+const say=i=>{const o=document.getElementById("info");if(o)o.textContent=(i+1)+". "+L[i].n+": "+L[i].d};
+function glow(c){const k=document.createElement("canvas");k.width=k.height=128;const g=k.getContext("2d"),q=g.createRadialGradient(64,64,0,64,64,64);q.addColorStop(0,"#fff");q.addColorStop(.18,c);q.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=q;g.fillRect(0,0,128,128);
+ return new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(k),blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}))}
+function build(){
+ R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;
+ scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(38,1,.1,100);
+ scene.add(new THREE.AmbientLight(0x334466,.9));
+ [[0xffffff,1.5,5,6,8],[0x3ad0ff,1.1,-8,1,2],[0xff8a3c,.9,3,-7,-3]].forEach(([c,i,x,y,z])=>{const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)});
+ atomG=new THREE.Group();nuc=new THREE.Group();scene.add(atomG);atomG.add(nuc);
+ const ball=new THREE.SphereGeometry(.46,48,48),mats=[0xd8362f,0x8f9bb0].map(c=>new THREE.MeshStandardMaterial({color:c,roughness:.32,metalness:.35}));
+ for(let i=0,N=26;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996,d=i%5?.95:.45,b=new THREE.Mesh(ball,mats[i%2]);b.position.set(Math.cos(a)*r*d,y*d,Math.sin(a)*r*d);nuc.add(b)}
+ const halo=glow("rgba(255,150,70,.35)");halo.scale.set(5.5,5.5,1);atomG.add(halo);
+ COL.forEach((c,i)=>{const o=new THREE.Group(),rad=3.2+i*.28,hex="#"+c.toString(16).padStart(6,"0");o.rotation.set(1.15+(i%2)*.35,i*Math.PI/5*2,i*.63);atomG.add(o);
+  o.add(new THREE.Mesh(new THREE.TorusGeometry(rad,.009,6,180),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.3,blending:THREE.AdditiveBlending,depthWrite:false})));
+  const parts=[];for(let k=0;k<16;k++){const s=glow(hex),z=k?.55*(1-k/16):1.05;s.scale.set(z,z,1);s.material.opacity=1-k/17;o.add(s);parts.push(s)}
+  E.push({parts,rad,phase:i*1.3,speed:1.1-i*.09})});
+ const stars=new THREE.BufferGeometry(),p=[];for(let i=0;i<1200;i++)p.push((Math.random()-.5)*60,(Math.random()-.5)*40,-8-Math.random()*25);
+ stars.setAttribute("position",new THREE.Float32BufferAttribute(p,3));scene.add(new THREE.Points(stars,new THREE.PointsMaterial({color:0xaaccff,size:.07,transparent:true,opacity:.7})));
+ const c=R.domElement;c.setAttribute("role","img");c.setAttribute("aria-label","مجسم ذرة ثلاثي الأبعاد يمثل الكفايات الخمس");
+ c.addEventListener("pointerdown",e=>{drag=[e.clientX,e.clientY];moved=0});
+ addEventListener("pointermove",e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];atomG.rotation.y+=dx/120;atomG.rotation.x+=dy/200;moved+=Math.abs(dx)+Math.abs(dy);drag=[e.clientX,e.clientY];paint()});
+ addEventListener("pointercancel",()=>drag=null);
+ addEventListener("pointerup",e=>{if(!drag)return;drag=null;if(moved>8)return;const b=c.getBoundingClientRect(),v=new THREE.Vector3();
+  const near=E.map((el,i)=>{el.parts[0].getWorldPosition(v).project(cam);return[Math.hypot((v.x+1)*b.width/2+b.left-e.clientX,(1-v.y)*b.height/2+b.top-e.clientY),i]}).sort((x,y)=>x[0]-y[0])[0];if(near[0]<40)say(near[1])});
+ (function loop(){requestAnimationFrame(loop);if(!c.isConnected||document.hidden||calmer)return;t+=.012;if(!drag)atomG.rotation.y+=.0025;paint()})();
+}
+function paint(){
+ nuc.rotation.set(t*.5,t*.7,0);nuc.scale.setScalar(1+Math.sin(t*3)*.015);
+ E.forEach(e=>e.parts.forEach((s,k)=>{const a=e.phase+t*e.speed*2-k*.05;s.position.set(Math.cos(a)*e.rad,Math.sin(a)*e.rad,0)}));
+ R.render(scene,cam)}
+function fit(h){const w=h.clientWidth,y=h.clientHeight;if(!w||!y)return;R.setSize(w,y,false);cam.aspect=w/y;cam.position.z=Math.max(14,13.5/cam.aspect);cam.updateProjectionMatrix();paint()}
+const ro=window.ResizeObserver&&new ResizeObserver(es=>es.forEach(e=>fit(e.target)));
+function mount(){
+ const h=document.getElementById("lab3d");if(!h||h.firstChild)return;
+ if(!failed)try{if(!R)build();h.append(R.domElement);ro?.disconnect();ro?.observe(h);fit(h);return}catch(e){failed=true;R=null}
+ h.innerHTML='<canvas id="atom" width="640" height="480"></canvas>'}
+addEventListener("click",e=>{const b=e.target.closest(".lp-keys button");if(b)say(+b.dataset.i)});
+new MutationObserver(mount).observe(m,{childList:true});mount();
+})();
+</script>
+
+
+
+<script>addEventListener("pointermove",e=>{const c=e.target.closest?.(".box,.tile,.lp-els details,.path li,.steps li,.grid div");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")},{passive:true})</script>
+
+
+
+
+</body></html>
